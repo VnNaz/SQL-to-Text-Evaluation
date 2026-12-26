@@ -1,0 +1,125 @@
+{
+  "cases": 52,
+  "total_facts": 200,
+  "correct": 174,
+  "accuracy": 0.87,
+  "confusion_matrix": {
+    "entailment": {
+      "entailment": 159,
+      "neutral": 10,
+      "contradiction": 4
+    },
+    "neutral": {
+      "entailment": 3,
+      "neutral": 8,
+      "contradiction": 3
+    },
+    "contradiction": {
+      "entailment": 6,
+      "neutral": 0,
+      "contradiction": 7
+    }
+  },
+  "per_label": {
+    "entailment": {
+      "precision": 0.9464285714285714,
+      "recall": 0.9190751445086706,
+      "f1": 0.9325513196480938,
+      "support": 173,
+      "predicted": 168
+    },
+    "neutral": {
+      "precision": 0.4444444444444444,
+      "recall": 0.5714285714285714,
+      "f1": 0.5,
+      "support": 14,
+      "predicted": 18
+    },
+    "contradiction": {
+      "precision": 0.5,
+      "recall": 0.5384615384615384,
+      "f1": 0.5185185185185185,
+      "support": 13,
+      "predicted": 14
+    }
+  },
+  "macro_average": {
+    "precision": 0.6302910052910052,
+    "recall": 0.6763217514662601,
+    "f1": 0.6503566127222041
+  },
+  "by_fact_type": {
+    "AGGREGATE": {
+      "correct": 28,
+      "total": 32,
+      "accuracy": 0.875
+    },
+    "DISTINCT": {
+      "correct": 2,
+      "total": 4,
+      "accuracy": 0.5
+    },
+    "FILTER": {
+      "correct": 13,
+      "total": 16,
+      "accuracy": 0.8125
+    },
+    "GROUP_BY": {
+      "correct": 7,
+      "total": 12,
+      "accuracy": 0.5833333333333334
+    },
+    "HAVING": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "JOIN": {
+      "correct": 6,
+      "total": 8,
+      "accuracy": 0.75
+    },
+    "LIMIT": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "LOGIC": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "OFFSET": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "ORDER_BY": {
+      "correct": 8,
+      "total": 12,
+      "accuracy": 0.6666666666666666
+    },
+    "SELECT": {
+      "correct": 44,
+      "total": 48,
+      "accuracy": 0.9166666666666666
+    },
+    "SOURCE": {
+      "correct": 52,
+      "total": 52,
+      "accuracy": 1.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "correct": 17,
+      "total": 20,
+      "accuracy": 0.85
+    },
+    "ru": {
+      "correct": 157,
+      "total": 180,
+      "accuracy": 0.8722222222222222
+    }
+  }
+}

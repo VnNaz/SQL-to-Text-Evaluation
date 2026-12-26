@@ -1,0 +1,354 @@
+{
+  "cases": 8,
+  "sql_groups": 4,
+  "correct_texts": 3,
+  "defective_texts": 5,
+  "ranking": {
+    "overall": {
+      "nli_coverage": {
+        "pairs": 4,
+        "wins": 3,
+        "ties": 1,
+        "losses": 0,
+        "ranking_score": 0.875,
+        "mean_margin": 0.25
+      },
+      "bleu4": {
+        "pairs": 4,
+        "wins": 2,
+        "ties": 0,
+        "losses": 2,
+        "ranking_score": 0.5,
+        "mean_margin": -0.024586924409762536
+      },
+      "rouge1_f1": {
+        "pairs": 4,
+        "wins": 4,
+        "ties": 0,
+        "losses": 0,
+        "ranking_score": 1.0,
+        "mean_margin": 0.06410256410256412
+      },
+      "rouge2_f1": {
+        "pairs": 4,
+        "wins": 0,
+        "ties": 1,
+        "losses": 3,
+        "ranking_score": 0.125,
+        "mean_margin": -0.13541666666666666
+      },
+      "rougeL_f1": {
+        "pairs": 4,
+        "wins": 4,
+        "ties": 0,
+        "losses": 0,
+        "ranking_score": 1.0,
+        "mean_margin": 0.06410256410256412
+      }
+    },
+    "by_defect": {
+      "extra_condition": {
+        "nli_coverage": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.5,
+          "mean_margin": 0.0
+        },
+        "bleu4": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.007470725478309181
+        },
+        "rouge1_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.12820512820512825
+        },
+        "rouge2_f1": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.0,
+          "mean_margin": -0.125
+        },
+        "rougeL_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.12820512820512825
+        }
+      },
+      "omission": {
+        "nli_coverage": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.33333333333333337
+        },
+        "bleu4": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.0,
+          "mean_margin": -0.05464043496308531
+        },
+        "rouge1_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.06153846153846154
+        },
+        "rouge2_f1": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.0,
+          "mean_margin": -0.25
+        },
+        "rougeL_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.06153846153846154
+        }
+      },
+      "wrong_operator": {
+        "nli_coverage": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.33333333333333337
+        },
+        "bleu4": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.0,
+          "mean_margin": -0.054935023692647064
+        },
+        "rouge1_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.032967032967033016
+        },
+        "rouge2_f1": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.0,
+          "mean_margin": -0.16666666666666666
+        },
+        "rougeL_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.032967032967033016
+        }
+      },
+      "wrong_order_and_missing_limit": {
+        "nli_coverage": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.33333333333333337
+        },
+        "bleu4": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.00375703553837305
+        },
+        "rouge1_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.03369963369963369
+        },
+        "rouge2_f1": {
+          "pairs": 1,
+          "wins": 0,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.5,
+          "mean_margin": 0.0
+        },
+        "rougeL_f1": {
+          "pairs": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.03369963369963369
+        }
+      }
+    },
+    "by_language": {
+      "ru": {
+        "nli_coverage": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.875,
+          "mean_margin": 0.25
+        },
+        "bleu4": {
+          "pairs": 4,
+          "wins": 2,
+          "ties": 0,
+          "losses": 2,
+          "ranking_score": 0.5,
+          "mean_margin": -0.024586924409762536
+        },
+        "rouge1_f1": {
+          "pairs": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.06410256410256412
+        },
+        "rouge2_f1": {
+          "pairs": 4,
+          "wins": 0,
+          "ties": 1,
+          "losses": 3,
+          "ranking_score": 0.125,
+          "mean_margin": -0.13541666666666666
+        },
+        "rougeL_f1": {
+          "pairs": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.06410256410256412
+        }
+      }
+    },
+    "unpaired_groups": [
+      "T06",
+      "T08"
+    ]
+  },
+  "nli_warning": {
+    "tp": 3,
+    "fp": 0,
+    "tn": 3,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.6,
+    "f1": 0.75
+  },
+  "mean_scores_by_category": {
+    "correct": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.024101234231485986,
+      "rouge1_f1": 0.20512820512820512,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.20512820512820512
+    },
+    "english": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.22613617379612147,
+      "rouge1_f1": 0.47619047619047616,
+      "rouge2_f1": 0.3157894736842105,
+      "rougeL_f1": 0.47619047619047616
+    },
+    "extra_condition": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.08295193507109859,
+      "rouge1_f1": 0.3333333333333333,
+      "rouge2_f1": 0.125,
+      "rougeL_f1": 0.3333333333333333
+    },
+    "omission": {
+      "n": 1,
+      "nli_coverage": 0.6666666666666666,
+      "bleu4": 0.14506309551249308,
+      "rouge1_f1": 0.4,
+      "rouge2_f1": 0.25,
+      "rougeL_f1": 0.4
+    },
+    "paraphrase": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.09042266054940777,
+      "rouge1_f1": 0.46153846153846156,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.46153846153846156
+    },
+    "wrong_logic": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.07545339613823569,
+      "rouge1_f1": 0.46153846153846156,
+      "rouge2_f1": 0.08333333333333333,
+      "rougeL_f1": 0.46153846153846156
+    },
+    "wrong_operator": {
+      "n": 1,
+      "nli_coverage": 0.6666666666666666,
+      "bleu4": 0.14535768424205484,
+      "rouge1_f1": 0.42857142857142855,
+      "rouge2_f1": 0.16666666666666666,
+      "rougeL_f1": 0.42857142857142855
+    },
+    "wrong_order_and_missing_limit": {
+      "n": 1,
+      "nli_coverage": 0.6666666666666666,
+      "bleu4": 0.020344198693112936,
+      "rouge1_f1": 0.17142857142857143,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.17142857142857143
+    }
+  },
+  "protocol": {
+    "bleu": "sentence BLEU-4, effective order, exponential smoothing, Unicode words/numbers, casefold, no punctuation",
+    "rouge": "ROUGE-1/2/L F1, same Unicode tokens, no stemming",
+    "bertscore": null,
+    "ranking": "same SQL/language, correct vs defective; wins=1 ties=0.5 losses=0; abs margin <=1e-8 is a tie",
+    "sha256": {
+      "dataset": "d7b6b6f3a632dfe774f0bf0e057937b3b1e3716efde05803b4619f84f62ddc87",
+      "references": "7369966dcd83968dca7f55f15cff92ab0358d6c856c8f876665c66ccb946b4f9",
+      "nli_results": "a74f1fdc9c3ce8c8dc9425ac7e50e223ff5464bc8f2056c74c742d92a29e3bde"
+    }
+  }
+}

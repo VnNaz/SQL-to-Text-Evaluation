@@ -1,0 +1,3 @@
+﻿id,focus,method,status,language,sql,text,generation_call_ms,evaluation_ms,total_facts,coverage,unknown_rate,contradiction_rate,error
+CUSTOM,,rule_based,ok,ru,"SELECT name, age FROM employees","Выбрать name, age из таблицы employees.",257.251,273.01,3,1.0,0.0,0.0,
+CUSTOM,,llm,ok,ru,"SELECT name, age FROM employees",Выбираются имена и возраст сотрудников из таблицы.,770.509,139.119,3,1.0,0.0,0.0,

@@ -1,0 +1,95 @@
+{
+  "cases": 8,
+  "total_facts": 32,
+  "correct": 30,
+  "accuracy": 0.9375,
+  "confusion_matrix": {
+    "entailment": {
+      "entailment": 27,
+      "neutral": 0,
+      "contradiction": 0
+    },
+    "neutral": {
+      "entailment": 1,
+      "neutral": 1,
+      "contradiction": 1
+    },
+    "contradiction": {
+      "entailment": 0,
+      "neutral": 0,
+      "contradiction": 2
+    }
+  },
+  "per_label": {
+    "entailment": {
+      "precision": 0.9642857142857143,
+      "recall": 1.0,
+      "f1": 0.9818181818181818,
+      "support": 27,
+      "predicted": 28
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "support": 3,
+      "predicted": 1
+    },
+    "contradiction": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 2,
+      "predicted": 3
+    }
+  },
+  "macro_average": {
+    "precision": 0.876984126984127,
+    "recall": 0.7777777777777777,
+    "f1": 0.7606060606060607
+  },
+  "by_fact_type": {
+    "FILTER": {
+      "correct": 9,
+      "total": 9,
+      "accuracy": 1.0
+    },
+    "LIMIT": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "LOGIC": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "ORDER_BY": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "SELECT": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0
+    },
+    "SOURCE": {
+      "correct": 8,
+      "total": 8,
+      "accuracy": 1.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "ru": {
+      "correct": 27,
+      "total": 29,
+      "accuracy": 0.9310344827586207
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿group,language,correct_id,defective_id,defect_category,nli_coverage_delta,nli_coverage_outcome,bleu4_delta,bleu4_outcome,rouge1_f1_delta,rouge1_f1_outcome,rouge2_f1_delta,rouge2_f1_outcome,rougeL_f1_delta,rougeL_f1_outcome
+T01,ru,T01,T05,wrong_order_and_missing_limit,0.33333333333333337,win,0.00375703553837305,win,0.03369963369963369,win,0.0,tie,0.03369963369963369,win
+T02,ru,T02,T03,omission,0.33333333333333337,win,-0.05464043496308531,loss,0.06153846153846154,win,-0.25,loss,0.06153846153846154,win
+T02,ru,T02,T04,wrong_operator,0.33333333333333337,win,-0.054935023692647064,loss,0.032967032967033016,win,-0.16666666666666666,loss,0.032967032967033016,win
+T02,ru,T02,T07,extra_condition,0.0,tie,0.007470725478309181,win,0.12820512820512825,win,-0.125,loss,0.12820512820512825,win

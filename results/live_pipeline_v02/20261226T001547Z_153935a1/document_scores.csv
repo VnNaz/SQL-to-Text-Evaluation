@@ -1,0 +1,49 @@
+﻿id,focus,method,status,language,sql,text,generation_call_ms,evaluation_ms,total_facts,coverage,unknown_rate,contradiction_rate,error
+LIVE01,SELECT,rule_based,ok,ru,"SELECT name, age FROM employees","Выбрать name, age из таблицы employees.",24025.007,190.975,3,1.0,0.0,0.0,
+LIVE01,SELECT,llm,generation_error,ru,"SELECT name, age FROM employees",,5241.462,,,,,,[LLM ERROR: [Errno 104] Connection reset by peer].
+LIVE02,SELECT,rule_based,ok,ru,"SELECT city, status FROM clients","Выбрать city, status из таблицы clients.",207.882,153.904,3,1.0,0.0,0.0,
+LIVE02,SELECT,llm,generation_error,ru,"SELECT city, status FROM clients",,5274.641,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE03,SOURCE,rule_based,ok,ru,SELECT * FROM departments,Выбрать все столбцы из таблицы departments.,183.107,112.242,2,1.0,0.0,0.0,
+LIVE03,SOURCE,llm,generation_error,ru,SELECT * FROM departments,,5250.179,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE04,SOURCE,rule_based,ok,ru,SELECT * FROM orders,Выбрать все столбцы из таблицы orders.,195.993,106.735,2,1.0,0.0,0.0,
+LIVE04,SOURCE,llm,generation_error,ru,SELECT * FROM orders,,5259.926,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE05,FILTER,rule_based,ok,ru,SELECT name FROM employees WHERE salary <= 73000,"Выбрать name из таблицы employees, где salary меньше или равно 73000.",186.637,141.801,3,1.0,0.0,0.0,
+LIVE05,FILTER,llm,generation_error,ru,SELECT name FROM employees WHERE salary <= 73000,,5246.191,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE06,FILTER,rule_based,ok,ru,SELECT city FROM clients WHERE status != 'blocked',"Выбрать city из таблицы clients, где status не равно blocked.",200.117,137.111,3,1.0,0.0,0.0,
+LIVE06,FILTER,llm,generation_error,ru,SELECT city FROM clients WHERE status != 'blocked',,5250.165,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE07,LOGIC,rule_based,ok,ru,SELECT name FROM employees WHERE age >= 26 AND salary < 78000,"Выбрать name из таблицы employees, где age больше или равно 26 и salary меньше 78000.",225.486,247.278,5,1.0,0.0,0.0,
+LIVE07,LOGIC,llm,generation_error,ru,SELECT name FROM employees WHERE age >= 26 AND salary < 78000,,5285.472,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE08,LOGIC,rule_based,ok,ru,SELECT name FROM clients WHERE city = 'Riga' OR city = 'Tallinn',"Выбрать name из таблицы clients, где city равно Riga или city равно Tallinn.",203.875,195.839,5,1.0,0.0,0.0,
+LIVE08,LOGIC,llm,generation_error,ru,SELECT name FROM clients WHERE city = 'Riga' OR city = 'Tallinn',,5281.965,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE09,DISTINCT,rule_based,ok,ru,"SELECT DISTINCT department, age FROM employees","Выбрать уникальные значения department, age из таблицы employees.",188.798,143.942,4,1.0,0.0,0.0,
+LIVE09,DISTINCT,llm,generation_error,ru,"SELECT DISTINCT department, age FROM employees",,5240.133,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE10,DISTINCT,rule_based,ok,ru,"SELECT DISTINCT city, status FROM clients","Выбрать уникальные значения city, status из таблицы clients.",193.151,145.734,4,0.75,0.0,0.25,
+LIVE10,DISTINCT,llm,generation_error,ru,"SELECT DISTINCT city, status FROM clients",,5248.85,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE11,AGGREGATE,rule_based,ok,ru,"SELECT SUM(amount), MAX(amount) FROM orders","Выбрать SUM(amount), MAX(amount) из таблицы orders.",183.605,120.04,3,1.0,0.0,0.0,
+LIVE11,AGGREGATE,llm,generation_error,ru,"SELECT SUM(amount), MAX(amount) FROM orders",,5241.222,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE12,AGGREGATE,rule_based,ok,ru,"SELECT MIN(age), AVG(age) FROM employees","Выбрать MIN(age), AVG(age) из таблицы employees.",193.576,123.977,3,1.0,0.0,0.0,
+LIVE12,AGGREGATE,llm,generation_error,ru,"SELECT MIN(age), AVG(age) FROM employees",,5249.489,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE13,JOIN,rule_based,ok,ru,"SELECT e.salary, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.id","Выбрать salary, department_name из таблицы employees (как e), левое соединение с таблицей departments по условию e.department_id = d.id.",198.874,294.086,4,1.0,0.0,0.0,
+LIVE13,JOIN,llm,generation_error,ru,"SELECT e.salary, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.id",,5231.286,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE14,JOIN,rule_based,ok,ru,"SELECT c.name, o.amount FROM clients c INNER JOIN orders o ON c.id = o.client_id","Выбрать name, amount из таблицы clients (как c), соединена с таблицей orders по условию c.id = o.client_id.",189.084,276.517,4,1.0,0.0,0.0,
+LIVE14,JOIN,llm,generation_error,ru,"SELECT c.name, o.amount FROM clients c INNER JOIN orders o ON c.id = o.client_id",,5232.35,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE15,GROUP_BY,rule_based,ok,ru,"SELECT status, COUNT(*) FROM clients GROUP BY status","Выбрать status, COUNT(*) из таблицы clients, сгруппировано по status.",180.026,157.921,4,1.0,0.0,0.0,
+LIVE15,GROUP_BY,llm,generation_error,ru,"SELECT status, COUNT(*) FROM clients GROUP BY status",,5258.156,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE16,GROUP_BY,rule_based,ok,ru,"SELECT department, status, COUNT(*) FROM employees GROUP BY department, status","Выбрать department, status, COUNT(*) из таблицы employees, сгруппировано по department, status.",196.78,204.302,5,1.0,0.0,0.0,
+LIVE16,GROUP_BY,llm,generation_error,ru,"SELECT department, status, COUNT(*) FROM employees GROUP BY department, status",,5253.872,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE17,HAVING,rule_based,ok,ru,"SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) >= 68000","Выбрать department, AVG(salary) из таблицы employees, сгруппировано по department, при условии AVG(salary) >= 68000.",178.812,253.283,5,1.0,0.0,0.0,
+LIVE17,HAVING,llm,generation_error,ru,"SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) >= 68000",,5238.469,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE18,HAVING,rule_based,ok,ru,"SELECT status, SUM(amount) FROM orders GROUP BY status HAVING SUM(amount) < 9500","Выбрать status, SUM(amount) из таблицы orders, сгруппировано по status, при условии SUM(amount) < 9500.",190.837,246.358,5,1.0,0.0,0.0,
+LIVE18,HAVING,llm,generation_error,ru,"SELECT status, SUM(amount) FROM orders GROUP BY status HAVING SUM(amount) < 9500",,5235.585,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE19,ORDER_BY,rule_based,ok,ru,"SELECT name, age FROM employees ORDER BY age ASC, name DESC","Выбрать name, age из таблицы employees, упорядочено по age по возрастанию и name по убыванию.",179.395,231.862,5,0.6,0.4,0.0,
+LIVE19,ORDER_BY,llm,generation_error,ru,"SELECT name, age FROM employees ORDER BY age ASC, name DESC",,5246.549,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE20,ORDER_BY,rule_based,ok,ru,"SELECT city, COUNT(*) FROM clients GROUP BY city ORDER BY COUNT(*) DESC","Выбрать city, COUNT(*) из таблицы clients, сгруппировано по city, упорядочено по COUNT(*) по убыванию.",210.388,200.562,5,0.8,0.0,0.2,
+LIVE20,ORDER_BY,llm,generation_error,ru,"SELECT city, COUNT(*) FROM clients GROUP BY city ORDER BY COUNT(*) DESC",,5255.292,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE21,LIMIT,rule_based,ok,ru,SELECT name FROM clients WHERE age > 31 ORDER BY name ASC LIMIT 7,"Выбрать name из таблицы clients, где age больше 31, упорядочено по name по возрастанию.",165.667,196.102,5,0.8,0.0,0.2,
+LIVE21,LIMIT,llm,generation_error,ru,SELECT name FROM clients WHERE age > 31 ORDER BY name ASC LIMIT 7,,5251.57,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE22,LIMIT,rule_based,ok,ru,SELECT department FROM employees ORDER BY department DESC LIMIT 13,"Выбрать department из таблицы employees, упорядочено по department по убыванию.",301.679,170.217,4,0.75,0.25,0.0,
+LIVE22,LIMIT,llm,generation_error,ru,SELECT department FROM employees ORDER BY department DESC LIMIT 13,,5272.552,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE23,OFFSET,rule_based,ok,ru,"SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 6 OFFSET 4","Выбрать name, salary из таблицы employees, упорядочено по salary по убыванию.",178.619,238.218,6,0.6666666666666666,0.3333333333333333,0.0,
+LIVE23,OFFSET,llm,generation_error,ru,"SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 6 OFFSET 4",,5248.479,,,,,,[LLM ERROR: Remote end closed connection without response].
+LIVE24,OFFSET,rule_based,ok,ru,SELECT city FROM clients ORDER BY city ASC OFFSET 9,"Выбрать city из таблицы clients, упорядочено по city по возрастанию.",172.385,169.181,4,0.75,0.25,0.0,
+LIVE24,OFFSET,llm,generation_error,ru,SELECT city FROM clients ORDER BY city ASC OFFSET 9,,5221.639,,,,,,[LLM ERROR: Remote end closed connection without response].

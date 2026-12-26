@@ -1,0 +1,122 @@
+[
+  {
+    "id": "LIVE01",
+    "focus": "SELECT",
+    "sql": "SELECT name, age FROM employees"
+  },
+  {
+    "id": "LIVE02",
+    "focus": "SELECT",
+    "sql": "SELECT city, status FROM clients"
+  },
+  {
+    "id": "LIVE03",
+    "focus": "SOURCE",
+    "sql": "SELECT * FROM departments"
+  },
+  {
+    "id": "LIVE04",
+    "focus": "SOURCE",
+    "sql": "SELECT * FROM orders"
+  },
+  {
+    "id": "LIVE05",
+    "focus": "FILTER",
+    "sql": "SELECT name FROM employees WHERE salary <= 73000"
+  },
+  {
+    "id": "LIVE06",
+    "focus": "FILTER",
+    "sql": "SELECT city FROM clients WHERE status != 'blocked'"
+  },
+  {
+    "id": "LIVE07",
+    "focus": "LOGIC",
+    "sql": "SELECT name FROM employees WHERE age >= 26 AND salary < 78000"
+  },
+  {
+    "id": "LIVE08",
+    "focus": "LOGIC",
+    "sql": "SELECT name FROM clients WHERE city = 'Riga' OR city = 'Tallinn'"
+  },
+  {
+    "id": "LIVE09",
+    "focus": "DISTINCT",
+    "sql": "SELECT DISTINCT department, age FROM employees"
+  },
+  {
+    "id": "LIVE10",
+    "focus": "DISTINCT",
+    "sql": "SELECT DISTINCT city, status FROM clients"
+  },
+  {
+    "id": "LIVE11",
+    "focus": "AGGREGATE",
+    "sql": "SELECT SUM(amount), MAX(amount) FROM orders"
+  },
+  {
+    "id": "LIVE12",
+    "focus": "AGGREGATE",
+    "sql": "SELECT MIN(age), AVG(age) FROM employees"
+  },
+  {
+    "id": "LIVE13",
+    "focus": "JOIN",
+    "sql": "SELECT e.salary, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.id"
+  },
+  {
+    "id": "LIVE14",
+    "focus": "JOIN",
+    "sql": "SELECT c.name, o.amount FROM clients c INNER JOIN orders o ON c.id = o.client_id"
+  },
+  {
+    "id": "LIVE15",
+    "focus": "GROUP_BY",
+    "sql": "SELECT status, COUNT(*) FROM clients GROUP BY status"
+  },
+  {
+    "id": "LIVE16",
+    "focus": "GROUP_BY",
+    "sql": "SELECT department, status, COUNT(*) FROM employees GROUP BY department, status"
+  },
+  {
+    "id": "LIVE17",
+    "focus": "HAVING",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) >= 68000"
+  },
+  {
+    "id": "LIVE18",
+    "focus": "HAVING",
+    "sql": "SELECT status, SUM(amount) FROM orders GROUP BY status HAVING SUM(amount) < 9500"
+  },
+  {
+    "id": "LIVE19",
+    "focus": "ORDER_BY",
+    "sql": "SELECT name, age FROM employees ORDER BY age ASC, name DESC"
+  },
+  {
+    "id": "LIVE20",
+    "focus": "ORDER_BY",
+    "sql": "SELECT city, COUNT(*) FROM clients GROUP BY city ORDER BY COUNT(*) DESC"
+  },
+  {
+    "id": "LIVE21",
+    "focus": "LIMIT",
+    "sql": "SELECT name FROM clients WHERE age > 31 ORDER BY name ASC LIMIT 7"
+  },
+  {
+    "id": "LIVE22",
+    "focus": "LIMIT",
+    "sql": "SELECT department FROM employees ORDER BY department DESC LIMIT 13"
+  },
+  {
+    "id": "LIVE23",
+    "focus": "OFFSET",
+    "sql": "SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 6 OFFSET 4"
+  },
+  {
+    "id": "LIVE24",
+    "focus": "OFFSET",
+    "sql": "SELECT city FROM clients ORDER BY city ASC OFFSET 9"
+  }
+]

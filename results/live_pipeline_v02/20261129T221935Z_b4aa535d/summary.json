@@ -1,0 +1,82 @@
+{
+  "run_mode": "live_evaluation",
+  "language": "ru",
+  "evaluation_model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "requested_device": "cpu",
+  "dataset_sha256": null,
+  "sql_count": 1,
+  "planned_attempts": 2,
+  "planned_fact_predictions": 6,
+  "generator_functions": {
+    "rule_based": "sql_to_text",
+    "llm": "sql_to_text_llm"
+  },
+  "distro": "Ubuntu",
+  "database": "sql_to_text",
+  "attempts": 2,
+  "status_counts": {
+    "ok": 2
+  },
+  "all_successful_by_method": {
+    "rule_based": {
+      "documents": 1,
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "micro_coverage": 1.0,
+      "micro_unknown_rate": 0.0,
+      "micro_contradiction_rate": 0.0,
+      "macro_coverage": 1.0,
+      "macro_unknown_rate": 0.0,
+      "macro_contradiction_rate": 0.0
+    },
+    "llm": {
+      "documents": 1,
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "micro_coverage": 1.0,
+      "micro_unknown_rate": 0.0,
+      "micro_contradiction_rate": 0.0,
+      "macro_coverage": 1.0,
+      "macro_unknown_rate": 0.0,
+      "macro_contradiction_rate": 0.0
+    }
+  },
+  "complete_sql_groups": 1,
+  "complete_groups_by_method": {
+    "rule_based": {
+      "documents": 1,
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "micro_coverage": 1.0,
+      "micro_unknown_rate": 0.0,
+      "micro_contradiction_rate": 0.0,
+      "macro_coverage": 1.0,
+      "macro_unknown_rate": 0.0,
+      "macro_contradiction_rate": 0.0
+    },
+    "llm": {
+      "documents": 1,
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "micro_coverage": 1.0,
+      "micro_unknown_rate": 0.0,
+      "micro_contradiction_rate": 0.0,
+      "macro_coverage": 1.0,
+      "macro_unknown_rate": 0.0,
+      "macro_contradiction_rate": 0.0
+    }
+  },
+  "paired_coverage": {
+    "llm_higher": 0,
+    "tie": 1,
+    "rule_based_higher": 0
+  }
+}

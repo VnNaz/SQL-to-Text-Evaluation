@@ -1,0 +1,82 @@
+{
+  "run_mode": "live_evaluation",
+  "language": "ru",
+  "evaluation_model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "requested_device": "cpu",
+  "dataset_sha256": "5fe6d13ef93fabe4bd11d7b82f6d81583c2614f840ce2cab92e30292e3c36bb5",
+  "sql_count": 24,
+  "planned_attempts": 48,
+  "planned_fact_predictions": 192,
+  "generator_functions": {
+    "rule_based": "sql_to_text",
+    "llm": "sql_to_text_llm"
+  },
+  "distro": "Ubuntu",
+  "database": "sql_to_text",
+  "attempts": 48,
+  "status_counts": {
+    "ok": 48
+  },
+  "all_successful_by_method": {
+    "rule_based": {
+      "documents": 24,
+      "total_facts": 96,
+      "entailment": 87,
+      "neutral": 6,
+      "contradiction": 3,
+      "micro_coverage": 0.90625,
+      "micro_unknown_rate": 0.0625,
+      "micro_contradiction_rate": 0.03125,
+      "macro_coverage": 0.9215277777777777,
+      "macro_unknown_rate": 0.05138888888888889,
+      "macro_contradiction_rate": 0.027083333333333334
+    },
+    "llm": {
+      "documents": 24,
+      "total_facts": 96,
+      "entailment": 83,
+      "neutral": 6,
+      "contradiction": 7,
+      "micro_coverage": 0.8645833333333334,
+      "micro_unknown_rate": 0.0625,
+      "micro_contradiction_rate": 0.07291666666666667,
+      "macro_coverage": 0.8840277777777777,
+      "macro_unknown_rate": 0.05416666666666667,
+      "macro_contradiction_rate": 0.06180555555555556
+    }
+  },
+  "complete_sql_groups": 24,
+  "complete_groups_by_method": {
+    "rule_based": {
+      "documents": 24,
+      "total_facts": 96,
+      "entailment": 87,
+      "neutral": 6,
+      "contradiction": 3,
+      "micro_coverage": 0.90625,
+      "micro_unknown_rate": 0.0625,
+      "micro_contradiction_rate": 0.03125,
+      "macro_coverage": 0.9215277777777777,
+      "macro_unknown_rate": 0.05138888888888889,
+      "macro_contradiction_rate": 0.027083333333333334
+    },
+    "llm": {
+      "documents": 24,
+      "total_facts": 96,
+      "entailment": 83,
+      "neutral": 6,
+      "contradiction": 7,
+      "micro_coverage": 0.8645833333333334,
+      "micro_unknown_rate": 0.0625,
+      "micro_contradiction_rate": 0.07291666666666667,
+      "macro_coverage": 0.8840277777777777,
+      "macro_unknown_rate": 0.05416666666666667,
+      "macro_contradiction_rate": 0.06180555555555556
+    }
+  },
+  "paired_coverage": {
+    "llm_higher": 2,
+    "tie": 17,
+    "rule_based_higher": 5
+  }
+}

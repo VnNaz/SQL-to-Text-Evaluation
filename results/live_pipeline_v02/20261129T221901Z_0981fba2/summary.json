@@ -1,0 +1,31 @@
+{
+  "run_mode": "generate_only",
+  "language": "ru",
+  "evaluation_model": null,
+  "requested_device": "cpu",
+  "dataset_sha256": null,
+  "sql_count": 1,
+  "planned_attempts": 1,
+  "planned_fact_predictions": 3,
+  "generator_functions": {
+    "llm": "sql_to_text_llm"
+  },
+  "distro": "Ubuntu",
+  "database": "sql_to_text",
+  "attempts": 1,
+  "status_counts": {
+    "generated_only": 1
+  },
+  "all_successful_by_method": {
+    "llm": {
+      "documents": 0
+    }
+  },
+  "complete_sql_groups": 0,
+  "complete_groups_by_method": {
+    "llm": {
+      "documents": 0
+    }
+  },
+  "paired_coverage": null
+}

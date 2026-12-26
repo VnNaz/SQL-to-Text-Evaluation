@@ -1,0 +1,80 @@
+[
+  {
+    "group": "B01",
+    "sql": "SELECT age FROM clients WHERE age >= 18",
+    "lang": "ru",
+    "reference": "Для клиентов в возрасте 18 лет и старше вернуть их возраст."
+  },
+  {
+    "group": "B02",
+    "sql": "SELECT DISTINCT city FROM clients",
+    "lang": "ru",
+    "reference": "Получить перечень различных городов клиентов, исключив дубликаты."
+  },
+  {
+    "group": "B03",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "lang": "ru",
+    "reference": "Определить число всех строк таблицы заказов."
+  },
+  {
+    "group": "B04",
+    "sql": "SELECT AVG(salary) FROM employees",
+    "lang": "ru",
+    "reference": "Рассчитать среднее значение зарплаты по сотрудникам."
+  },
+  {
+    "group": "B05",
+    "sql": "SELECT SUM(amount) FROM orders WHERE amount > 100",
+    "lang": "ru",
+    "reference": "Сложить стоимость всех заказов, для которых стоимость превышает 100."
+  },
+  {
+    "group": "B06",
+    "sql": "SELECT MIN(age), MAX(age) FROM employees",
+    "lang": "ru",
+    "reference": "Определить два показателя по сотрудникам: минимальный и максимальный возраст."
+  },
+  {
+    "group": "B07",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department",
+    "lang": "ru",
+    "reference": "Для каждого отдела сотрудников вернуть его обозначение и число записей в этом отделе."
+  },
+  {
+    "group": "B08",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5",
+    "lang": "ru",
+    "reference": "Для каждого отдела сотрудников вывести отдел и число записей, сохранив только отделы с количеством записей свыше 5."
+  },
+  {
+    "group": "B09",
+    "sql": "SELECT e.name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id=d.id",
+    "lang": "ru",
+    "reference": "Вернуть имя сотрудника и название его отдела, сопоставляя идентификатор отдела в данных сотрудника с идентификатором в таблице отделов; оставить только совпавшие пары."
+  },
+  {
+    "group": "B10",
+    "sql": "SELECT e.name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id=d.id",
+    "lang": "ru",
+    "reference": "Вернуть имена сотрудников и названия отделов, сопоставляя идентификатор отдела сотрудника с идентификатором отдела; сохранить каждого сотрудника, даже если соответствующий отдел отсутствует."
+  },
+  {
+    "group": "B11",
+    "sql": "SELECT name, age FROM clients ORDER BY age DESC, name ASC LIMIT 10 OFFSET 20",
+    "lang": "ru",
+    "reference": "Получить имена и возраст клиентов, упорядочив их прежде всего от старших к младшим, а при равном возрасте — по имени по возрастанию; пропустить 20 записей и взять до 10 следующих."
+  },
+  {
+    "group": "B12",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department ORDER BY AVG(salary) DESC",
+    "lang": "ru",
+    "reference": "Для каждого отдела сотрудников вывести отдел и среднюю зарплату, расположив отделы от большей средней зарплаты к меньшей."
+  },
+  {
+    "group": "B13",
+    "sql": "SELECT name FROM clients WHERE age > 30 AND age < 60",
+    "lang": "en",
+    "reference": "Retrieve the names of clients satisfying both age restrictions: older than 30 and younger than 60."
+  }
+]

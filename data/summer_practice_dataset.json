@@ -1,0 +1,497 @@
+[
+    {
+        "sql": "SELECT * FROM employees",
+        "test_id": 1,
+        "category": "simple_select",
+        "query_id": 1,
+        "descriptions": [
+            {
+                "id": 42,
+                "method": "llm",
+                "query_id": 1,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбор всех столбцов из таблицы сотрудники.",
+                "generation_time_ms": 439
+            },
+            {
+                "id": 63,
+                "method": "rule_based",
+                "query_id": 1,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать все столбцы из таблицы employees.",
+                "generation_time_ms": 1
+            }
+        ],
+        "reference_text": "Select all columns from the employees table."
+    },
+    {
+        "sql": "SELECT name, salary FROM employees WHERE salary > 50000",
+        "test_id": 2,
+        "category": "simple_select",
+        "query_id": 2,
+        "descriptions": [
+            {
+                "id": 43,
+                "method": "llm",
+                "query_id": 2,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбор имени и зарплаты сотрудников с зарплатой больше 50000.",
+                "generation_time_ms": 375
+            },
+            {
+                "id": 64,
+                "method": "rule_based",
+                "query_id": 2,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, salary из таблицы employees, где salary больше 50000.",
+                "generation_time_ms": 5
+            },
+            {
+                "id": 111,
+                "method": "llm",
+                "query_id": 2,
+                "created_at": "2026-11-29T23:18:02.040232",
+                "model_name": "qwen2.5:7b",
+                "description": "[LLM ERROR: <urlopen error timed out>].",
+                "generation_time_ms": 120108
+            }
+        ],
+        "reference_text": "Select name and salary from the employees table where salary is greater than 50000."
+    },
+    {
+        "sql": "SELECT product_name, price FROM products ORDER BY price DESC",
+        "test_id": 3,
+        "category": "simple_select",
+        "query_id": 3,
+        "descriptions": [
+            {
+                "id": 44,
+                "method": "llm",
+                "query_id": 3,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются названия продуктов и их цены из таблицы продуктов, сортируя по убыванию цены.",
+                "generation_time_ms": 453
+            },
+            {
+                "id": 65,
+                "method": "rule_based",
+                "query_id": 3,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать product_name, price из таблицы products, упорядочено по price по убыванию.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select product name and price from the products table ordered by price in descending order."
+    },
+    {
+        "sql": "SELECT name FROM students WHERE age >= 18 LIMIT 10",
+        "test_id": 4,
+        "category": "simple_select",
+        "query_id": 4,
+        "descriptions": [
+            {
+                "id": 45,
+                "method": "llm",
+                "query_id": 4,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбор имен студентов старше или равных 18 лет, отображение первых 10 результатов.",
+                "generation_time_ms": 443
+            },
+            {
+                "id": 66,
+                "method": "rule_based",
+                "query_id": 4,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name из таблицы students, где age больше или равно 18.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select name from the students table where age is greater than or equal to 18, limited to 10 results."
+    },
+    {
+        "sql": "SELECT DISTINCT department FROM employees",
+        "test_id": 5,
+        "category": "simple_select",
+        "query_id": 5,
+        "descriptions": [
+            {
+                "id": 46,
+                "method": "llm",
+                "query_id": 5,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Уникальные названия отделов из таблицы сотрудников.",
+                "generation_time_ms": 292
+            },
+            {
+                "id": 67,
+                "method": "rule_based",
+                "query_id": 5,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать уникальные значения department из таблицы employees.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select distinct values of department from the employees table."
+    },
+    {
+        "sql": "SELECT e.name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id = d.id",
+        "test_id": 6,
+        "category": "join",
+        "query_id": 6,
+        "descriptions": [
+            {
+                "id": 47,
+                "method": "llm",
+                "query_id": 6,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются имена сотрудников и названия их отделов из таблицы сотрудников, соединенной с таблицей отделов по соответствию идентификаторов отделов.",
+                "generation_time_ms": 630
+            },
+            {
+                "id": 68,
+                "method": "rule_based",
+                "query_id": 6,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, department_name из таблицы employees (как e), соединена с таблицей departments по условию e.department_id = d.id.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select employee name and department name from the employees table joined with the departments table on matching department id."
+    },
+    {
+        "sql": "SELECT c.name, o.order_date FROM customers c LEFT JOIN orders o ON c.id = o.customer_id WHERE o.order_date IS NOT NULL",
+        "test_id": 7,
+        "category": "join",
+        "query_id": 7,
+        "descriptions": [
+            {
+                "id": 48,
+                "method": "llm",
+                "query_id": 7,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются имена клиентов и даты их заказов из таблицы клиентов и заказов, при этом все клиенты учитываются, даже если у них нет заказов.",
+                "generation_time_ms": 614
+            },
+            {
+                "id": 69,
+                "method": "rule_based",
+                "query_id": 7,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, order_date из таблицы customers (как c), левое соединение с таблицей orders по условию c.id = o.customer_id, где NOT order_date пустое (null).",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select customer name and order date from the customers table left joined with the orders table on matching customer id, where order date is not empty."
+    },
+    {
+        "sql": "SELECT department, COUNT(*) AS employee_count FROM employees GROUP BY department",
+        "test_id": 8,
+        "category": "aggregate",
+        "query_id": 8,
+        "descriptions": [
+            {
+                "id": 49,
+                "method": "llm",
+                "query_id": 8,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Подсчитывается количество сотрудников в каждом отделе.",
+                "generation_time_ms": 265
+            },
+            {
+                "id": 70,
+                "method": "rule_based",
+                "query_id": 8,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать department, COUNT(*) (как employee_count) из таблицы employees, сгруппировано по department.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select department and the total number of records as employee count from the employees table, grouped by department."
+    },
+    {
+        "sql": "SELECT department, AVG(salary) AS avg_salary, MAX(salary) AS max_salary FROM employees GROUP BY department HAVING AVG(salary) > 60000",
+        "test_id": 9,
+        "category": "aggregate",
+        "query_id": 9,
+        "descriptions": [
+            {
+                "id": 50,
+                "method": "llm",
+                "query_id": 9,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выборка部门、平均工资和最高工资，按部门分组，只显示平均工资大于60000的部门。.",
+                "generation_time_ms": 491
+            },
+            {
+                "id": 71,
+                "method": "rule_based",
+                "query_id": 9,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать department, AVG(salary) (как avg_salary), MAX(salary) (как max_salary) из таблицы employees, сгруппировано по department, при условии AVG(salary) > 60000.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select department, the average salary, and the maximum salary from the employees table, grouped by department, having average salary greater than 60000."
+    },
+    {
+        "sql": "SELECT name, email FROM users WHERE status = 'active' AND created_at > '2024-01-01' ORDER BY name ASC",
+        "test_id": 10,
+        "category": "filter",
+        "query_id": 10,
+        "descriptions": [
+            {
+                "id": 51,
+                "method": "llm",
+                "query_id": 10,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются имена и электронные адреса активных пользователей, зарегистрированных после 1 января 2024 года, отсортированные по имени в алфавитном порядке.",
+                "generation_time_ms": 722
+            },
+            {
+                "id": 72,
+                "method": "rule_based",
+                "query_id": 10,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, email из таблицы users, где status равно active и created_at больше 2024-01-01, упорядочено по name по возрастанию.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select name and email from the users table where status equals active and created at is greater than 2024-01-01, ordered by name in ascending order."
+    },
+    {
+        "sql": "SELECT * FROM products WHERE product_name LIKE '%phone%' AND price BETWEEN 100 AND 1000",
+        "test_id": 11,
+        "category": "filter",
+        "query_id": 11,
+        "descriptions": [
+            {
+                "id": 52,
+                "method": "llm",
+                "query_id": 11,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются все товары из таблицы продуктов, у которых в названии есть слово \"phone\" и цена находится между 100 и 1000.",
+                "generation_time_ms": 589
+            },
+            {
+                "id": 73,
+                "method": "rule_based",
+                "query_id": 11,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать все столбцы из таблицы products, где product_name соответствует шаблону %phone% и price BETWEEN 100 и 1000.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select all columns from the products table where product name matches the pattern containing phone and price is between 100 and 1000."
+    },
+    {
+        "sql": "SELECT name, country FROM suppliers WHERE country IN ('USA', 'Germany', 'Japan') ORDER BY country",
+        "test_id": 12,
+        "category": "filter",
+        "query_id": 12,
+        "descriptions": [
+            {
+                "id": 53,
+                "method": "llm",
+                "query_id": 12,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются имена и страны поставщиков из таблицы suppliers, где страна является США, Германией или Японией, с сортировкой по странам в алфавитном порядке.",
+                "generation_time_ms": 734
+            },
+            {
+                "id": 74,
+                "method": "rule_based",
+                "query_id": 12,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, country из таблицы suppliers, где country входит в (USA, Germany, Japan), упорядочено по country по возрастанию.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select name and country from the suppliers table where country is one of USA, Germany, or Japan, ordered by country."
+    },
+    {
+        "sql": "SELECT name, salary FROM employees WHERE salary > (SELECT AVG(salary) FROM employees)",
+        "test_id": 13,
+        "category": "subquery",
+        "query_id": 13,
+        "descriptions": [
+            {
+                "id": 54,
+                "method": "llm",
+                "query_id": 13,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются имена и зарплаты сотрудников с зарплатой выше средней по компании.",
+                "generation_time_ms": 386
+            },
+            {
+                "id": 75,
+                "method": "rule_based",
+                "query_id": 13,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, salary из таблицы employees, где salary больше (SELECT AVG(salary) FROM employees).",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select name and salary from the employees table where salary is greater than the average salary of all employees."
+    },
+    {
+        "sql": "SELECT product_name FROM products WHERE category_id IN (SELECT id FROM categories WHERE name = 'Electronics')",
+        "test_id": 14,
+        "category": "subquery",
+        "query_id": 14,
+        "descriptions": [
+            {
+                "id": 55,
+                "method": "llm",
+                "query_id": 14,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются названия продуктов из таблицы продуктов, если их категория относится к электронике.",
+                "generation_time_ms": 424
+            },
+            {
+                "id": 76,
+                "method": "rule_based",
+                "query_id": 14,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать product_name из таблицы products, где category_id входит в (SELECT id FROM categories WHERE name равно Electronics).",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select product name from the products table where category id is in the list of ids from the categories table where name equals Electronics."
+    },
+    {
+        "sql": "SELECT o.id, c.name, p.product_name, oi.quantity FROM orders o INNER JOIN customers c ON o.customer_id = c.id INNER JOIN order_items oi ON o.id = oi.order_id INNER JOIN products p ON oi.product_id = p.id WHERE o.order_date > '2024-06-01'",
+        "test_id": 15,
+        "category": "join",
+        "query_id": 15,
+        "descriptions": [
+            {
+                "id": 56,
+                "method": "llm",
+                "query_id": 15,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются идентификаторы заказов, имена клиентов, названия продуктов и количества товаров для заказов, сделанных после 1 июня 2024 года.",
+                "generation_time_ms": 730
+            },
+            {
+                "id": 77,
+                "method": "rule_based",
+                "query_id": 15,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать id, name, product_name, quantity из таблицы orders (как o), соединена с таблицей customers по условию o.customer_id = c.id, соединена с таблицей order_items по условию o.id = oi.order_id, соединена с таблицей products по условию oi.product_id = p.id, где order_date больше 2024-06-01.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select order id, customer name, product name, and quantity from the orders table joined with customers, order items, and products tables, where order date is after 2024-06-01."
+    },
+    {
+        "sql": "SELECT d.department_name FROM departments d WHERE EXISTS (SELECT 1 FROM employees e WHERE e.department_id = d.id AND e.salary > 100000)",
+        "test_id": 16,
+        "category": "subquery",
+        "query_id": 16,
+        "descriptions": [
+            {
+                "id": 57,
+                "method": "llm",
+                "query_id": 16,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выбираются названия отделов, в которых есть сотрудники с зарплатой более 100 000.",
+                "generation_time_ms": 466
+            },
+            {
+                "id": 78,
+                "method": "rule_based",
+                "query_id": 16,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать department_name из таблицы departments (как d), где EXISTS(SELECT 1 FROM employees AS e WHERE department_id равно id и salary больше 100000).",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select department name from the departments table where there exists at least one employee in that department with a salary greater than 100000."
+    },
+    {
+        "sql": "SELECT department, COUNT(*) AS total, SUM(CASE WHEN salary > 70000 THEN 1 ELSE 0 END) AS high_earners FROM employees GROUP BY department ORDER BY high_earners DESC",
+        "test_id": 17,
+        "category": "aggregate",
+        "query_id": 17,
+        "descriptions": [
+            {
+                "id": 58,
+                "method": "llm",
+                "query_id": 17,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Таблица employees группируется по отделам и подсчитывается общее количество сотрудников, а также число сотрудников с зарплатой более 70 000, после чего результаты сортируются по числу высокооплачиваемых сотрудников в порядке убывания.",
+                "generation_time_ms": 945
+            },
+            {
+                "id": 79,
+                "method": "rule_based",
+                "query_id": 17,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать department, COUNT(*) (как total), SUM(CASE WHEN salary > 70000 THEN 1 ELSE 0 END) (как high_earners) из таблицы employees, сгруппировано по department, упорядочено по high_earners по убыванию.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select department, total number of employees, and the count of employees earning more than 70000 as high earners, grouped by department, ordered by high earners in descending order."
+    },
+    {
+        "sql": "SELECT e.name, e.salary, d.department_name FROM employees e INNER JOIN departments d ON e.department_id = d.id WHERE e.salary > (SELECT AVG(e2.salary) FROM employees e2 WHERE e2.department_id = e.department_id) ORDER BY d.department_name, e.salary DESC",
+        "test_id": 18,
+        "category": "subquery",
+        "query_id": 18,
+        "descriptions": [
+            {
+                "id": 59,
+                "method": "llm",
+                "query_id": 18,
+                "created_at": "2026-06-27T16:41:49.175306",
+                "model_name": "qwen2.5:7b",
+                "description": "Выборка имен и зарплат сотрудников с указанием их отделов, где зарплата выше средней по отделу, сначала группируя по названию отдела, а затем по убыванию зарплаты.",
+                "generation_time_ms": 803
+            },
+            {
+                "id": 80,
+                "method": "rule_based",
+                "query_id": 18,
+                "created_at": "2026-06-27T16:53:03.64374",
+                "model_name": null,
+                "description": "Выбрать name, salary, department_name из таблицы employees (как e), соединена с таблицей departments по условию e.department_id = d.id, где salary больше (SELECT AVG(salary) FROM employees AS e2 WHERE department_id равно department_id), упорядочено по department_name по возрастанию и salary по убыванию.",
+                "generation_time_ms": 0
+            }
+        ],
+        "reference_text": "Select employee name, salary, and department name from employees joined with departments, where the employee salary is greater than the average salary in their own department, ordered by department name and salary in descending order."
+    }
+]

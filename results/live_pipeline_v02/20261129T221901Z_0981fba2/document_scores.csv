@@ -1,0 +1,2 @@
+﻿id,focus,method,status,language,sql,text,generation_call_ms,evaluation_ms,total_facts,coverage,unknown_rate,contradiction_rate,error
+CUSTOM,,llm,generated_only,ru,"SELECT name, age FROM employees",Выбираются имена и возраст сотрудников из таблицы.,15734.154,,,,,,

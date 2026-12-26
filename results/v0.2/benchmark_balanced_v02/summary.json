@@ -1,0 +1,141 @@
+{
+  "cases": 72,
+  "total_facts": 72,
+  "correct": 57,
+  "accuracy": 0.7916666666666666,
+  "confusion_matrix": {
+    "entailment": {
+      "entailment": 23,
+      "neutral": 1,
+      "contradiction": 0
+    },
+    "neutral": {
+      "entailment": 5,
+      "neutral": 15,
+      "contradiction": 4
+    },
+    "contradiction": {
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 19
+    }
+  },
+  "per_label": {
+    "entailment": {
+      "precision": 0.696969696969697,
+      "recall": 0.9583333333333334,
+      "f1": 0.8070175438596491,
+      "support": 24,
+      "predicted": 33
+    },
+    "neutral": {
+      "precision": 0.9375,
+      "recall": 0.625,
+      "f1": 0.75,
+      "support": 24,
+      "predicted": 16
+    },
+    "contradiction": {
+      "precision": 0.8260869565217391,
+      "recall": 0.7916666666666666,
+      "f1": 0.8085106382978723,
+      "support": 24,
+      "predicted": 23
+    }
+  },
+  "macro_average": {
+    "precision": 0.820185551163812,
+    "recall": 0.7916666666666666,
+    "f1": 0.7885093940525071
+  },
+  "by_fact_type": {
+    "AGGREGATE": {
+      "correct": 6,
+      "total": 6,
+      "accuracy": 1.0
+    },
+    "DISTINCT": {
+      "correct": 4,
+      "total": 6,
+      "accuracy": 0.6666666666666666
+    },
+    "FILTER": {
+      "correct": 6,
+      "total": 6,
+      "accuracy": 1.0
+    },
+    "GROUP_BY": {
+      "correct": 4,
+      "total": 6,
+      "accuracy": 0.6666666666666666
+    },
+    "HAVING": {
+      "correct": 4,
+      "total": 6,
+      "accuracy": 0.6666666666666666
+    },
+    "JOIN": {
+      "correct": 5,
+      "total": 6,
+      "accuracy": 0.8333333333333334
+    },
+    "LIMIT": {
+      "correct": 5,
+      "total": 6,
+      "accuracy": 0.8333333333333334
+    },
+    "LOGIC": {
+      "correct": 2,
+      "total": 6,
+      "accuracy": 0.3333333333333333
+    },
+    "OFFSET": {
+      "correct": 6,
+      "total": 6,
+      "accuracy": 1.0
+    },
+    "ORDER_BY": {
+      "correct": 6,
+      "total": 6,
+      "accuracy": 1.0
+    },
+    "SELECT": {
+      "correct": 5,
+      "total": 6,
+      "accuracy": 0.8333333333333334
+    },
+    "SOURCE": {
+      "correct": 4,
+      "total": 6,
+      "accuracy": 0.6666666666666666
+    }
+  },
+  "by_language": {
+    "en": {
+      "correct": 29,
+      "total": 36,
+      "accuracy": 0.8055555555555556
+    },
+    "ru": {
+      "correct": 28,
+      "total": 36,
+      "accuracy": 0.7777777777777778
+    }
+  },
+  "evaluation_scope": "designated_target_facts_only",
+  "sql_groups": 24,
+  "majority_baseline_accuracy": 0.3333333333333333,
+  "target_warning": {
+    "tp": 38,
+    "fp": 1,
+    "tn": 23,
+    "fn": 10,
+    "precision": 0.9743589743589743,
+    "recall": 0.7916666666666666,
+    "f1": 0.8735632183908046,
+    "false_positive_rate": 0.041666666666666664
+  },
+  "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "device": "cpu",
+  "dataset": "benchmark_balanced_v02.json"
+}

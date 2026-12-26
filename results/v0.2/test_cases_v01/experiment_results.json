@@ -1,0 +1,715 @@
+[
+  {
+    "id": "T01",
+    "category": "correct",
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ],
+    "sql": "SELECT name, salary FROM employees WHERE salary > 50000 ORDER BY salary DESC LIMIT 10",
+    "text": "Вывести имена и зарплаты сотрудников с зарплатой больше 50000, отсортированные по убыванию зарплаты, не более 10 результатов.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 6,
+      "entailment": 6,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.998881995677948,
+        "probabilities": {
+          "entailment": 0.998881995677948,
+          "neutral": 0.0009091355022974312,
+          "contradiction": 0.00020885741105303168
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "salary"
+        },
+        "hypothesis": "Выбираются зарплаты.",
+        "label": "entailment",
+        "confidence": 0.9983862638473511,
+        "probabilities": {
+          "entailment": 0.9983862638473511,
+          "neutral": 0.001201211242005229,
+          "contradiction": 0.00041248544584959745
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9989331364631653,
+        "probabilities": {
+          "entailment": 0.9989331364631653,
+          "neutral": 0.0007050969288684428,
+          "contradiction": 0.00036181407631374896
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "entailment",
+        "confidence": 0.9979138970375061,
+        "probabilities": {
+          "entailment": 0.9979138970375061,
+          "neutral": 0.0018850668566301465,
+          "contradiction": 0.00020098981622140855
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "ORDER_BY",
+          "column": "salary",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «зарплата» по убыванию.",
+        "label": "entailment",
+        "confidence": 0.9987323880195618,
+        "probabilities": {
+          "entailment": 0.9987323880195618,
+          "neutral": 0.001150196185335517,
+          "contradiction": 0.00011741004709620029
+        }
+      },
+      {
+        "fact": {
+          "id": "F6",
+          "type": "LIMIT",
+          "value": 10
+        },
+        "hypothesis": "Количество результатов ограничено 10.",
+        "label": "entailment",
+        "confidence": 0.997001588344574,
+        "probabilities": {
+          "entailment": 0.997001588344574,
+          "neutral": 0.0027317514177411795,
+          "contradiction": 0.00026659879949875176
+        }
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "category": "paraphrase",
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ],
+    "sql": "SELECT name FROM employees WHERE salary > 50000",
+    "text": "Получить имена работников, получающих более 50000.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9981471300125122,
+        "probabilities": {
+          "entailment": 0.9981471300125122,
+          "neutral": 0.0015069837681949139,
+          "contradiction": 0.0003459548461250961
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988985061645508,
+        "probabilities": {
+          "entailment": 0.9988985061645508,
+          "neutral": 0.0006953949341550469,
+          "contradiction": 0.000406025123083964
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "entailment",
+        "confidence": 0.9944527745246887,
+        "probabilities": {
+          "entailment": 0.9944527745246887,
+          "neutral": 0.005491465330123901,
+          "contradiction": 5.568997221416794e-05
+        }
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "category": "omission",
+    "expected": [
+      "entailment",
+      "entailment",
+      "neutral"
+    ],
+    "sql": "SELECT name FROM employees WHERE salary > 50000",
+    "text": "Вывести имена сотрудников.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 2,
+      "neutral": 1,
+      "contradiction": 0,
+      "coverage": 0.6666666666666666,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.3333333333333333
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9979979395866394,
+        "probabilities": {
+          "entailment": 0.9979979395866394,
+          "neutral": 0.001764384564012289,
+          "contradiction": 0.00023771253472659737
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990891218185425,
+        "probabilities": {
+          "entailment": 0.9990891218185425,
+          "neutral": 0.000750586623325944,
+          "contradiction": 0.0001603172131581232
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "neutral",
+        "confidence": 0.9985256791114807,
+        "probabilities": {
+          "entailment": 0.00019802960741799325,
+          "neutral": 0.9985256791114807,
+          "contradiction": 0.0012763342820107937
+        }
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "category": "wrong_operator",
+    "expected": [
+      "entailment",
+      "entailment",
+      "contradiction"
+    ],
+    "sql": "SELECT name FROM employees WHERE salary > 50000",
+    "text": "Вывести имена сотрудников с зарплатой меньше 50000.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 2,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.6666666666666666,
+      "contradiction_rate": 0.3333333333333333,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9987815022468567,
+        "probabilities": {
+          "entailment": 0.9987815022468567,
+          "neutral": 0.0010424850042909384,
+          "contradiction": 0.0001759352016961202
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9991071820259094,
+        "probabilities": {
+          "entailment": 0.9991071820259094,
+          "neutral": 0.0006754113710485399,
+          "contradiction": 0.00021739769726991653
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "contradiction",
+        "confidence": 0.9958735108375549,
+        "probabilities": {
+          "entailment": 0.002855481579899788,
+          "neutral": 0.0012710518203675747,
+          "contradiction": 0.9958735108375549
+        }
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "category": "wrong_order_and_missing_limit",
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction",
+      "neutral"
+    ],
+    "sql": "SELECT name, salary FROM employees WHERE salary > 50000 ORDER BY salary DESC LIMIT 10",
+    "text": "Вывести имена и зарплаты сотрудников с зарплатой больше 50000, отсортированные по возрастанию зарплаты.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 6,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 2,
+      "coverage": 0.6666666666666666,
+      "contradiction_rate": 0.3333333333333333,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9987369179725647,
+        "probabilities": {
+          "entailment": 0.9987369179725647,
+          "neutral": 0.0010014694416895509,
+          "contradiction": 0.00026156989042647183
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "salary"
+        },
+        "hypothesis": "Выбираются зарплаты.",
+        "label": "entailment",
+        "confidence": 0.9978606104850769,
+        "probabilities": {
+          "entailment": 0.9978606104850769,
+          "neutral": 0.0015022801235318184,
+          "contradiction": 0.0006370980991050601
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9989078044891357,
+        "probabilities": {
+          "entailment": 0.9989078044891357,
+          "neutral": 0.00074365409091115,
+          "contradiction": 0.0003485652559902519
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "entailment",
+        "confidence": 0.9973710775375366,
+        "probabilities": {
+          "entailment": 0.9973710775375366,
+          "neutral": 0.002479167655110359,
+          "contradiction": 0.000149718121974729
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "ORDER_BY",
+          "column": "salary",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «зарплата» по убыванию.",
+        "label": "contradiction",
+        "confidence": 0.9985870122909546,
+        "probabilities": {
+          "entailment": 0.0008769544656388462,
+          "neutral": 0.0005360181094147265,
+          "contradiction": 0.9985870122909546
+        }
+      },
+      {
+        "fact": {
+          "id": "F6",
+          "type": "LIMIT",
+          "value": 10
+        },
+        "hypothesis": "Количество результатов ограничено 10.",
+        "label": "contradiction",
+        "confidence": 0.9994667172431946,
+        "probabilities": {
+          "entailment": 0.00018597445159684867,
+          "neutral": 0.00034730820334516466,
+          "contradiction": 0.9994667172431946
+        }
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "category": "wrong_logic",
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ],
+    "sql": "SELECT name FROM employees WHERE salary > 50000 AND age > 30",
+    "text": "Вывести имена сотрудников, у которых зарплата больше 50000 или возраст больше 30.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9986459612846375,
+        "probabilities": {
+          "entailment": 0.9986459612846375,
+          "neutral": 0.0010370251256972551,
+          "contradiction": 0.000317084020934999
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990047812461853,
+        "probabilities": {
+          "entailment": 0.9990047812461853,
+          "neutral": 0.0006616163882426918,
+          "contradiction": 0.0003335930814500898
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "entailment",
+        "confidence": 0.9983561635017395,
+        "probabilities": {
+          "entailment": 0.9983561635017395,
+          "neutral": 0.0014128737384453416,
+          "contradiction": 0.00023090069589670748
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "age",
+          "operator": ">",
+          "value": "30",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: возраст больше 30.",
+        "label": "entailment",
+        "confidence": 0.9980326294898987,
+        "probabilities": {
+          "entailment": 0.9980326294898987,
+          "neutral": 0.001717777457088232,
+          "contradiction": 0.00024966822820715606
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LOGIC",
+          "operator": "AND",
+          "operands": [
+            "F3",
+            "F4"
+          ]
+        },
+        "hypothesis": "Запрос содержит условие: (зарплата больше 50000 и возраст больше 30).",
+        "label": "entailment",
+        "confidence": 0.9984536170959473,
+        "probabilities": {
+          "entailment": 0.9984536170959473,
+          "neutral": 0.0013980012154206634,
+          "contradiction": 0.0001484683743910864
+        }
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "category": "extra_condition",
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ],
+    "sql": "SELECT name FROM employees WHERE salary > 50000",
+    "text": "Вывести имена сотрудников с зарплатой больше 50000 и возрастом больше 30.",
+    "language": "ru",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9987155199050903,
+        "probabilities": {
+          "entailment": 0.9987155199050903,
+          "neutral": 0.0010161848040297627,
+          "contradiction": 0.00026840652571991086
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990710020065308,
+        "probabilities": {
+          "entailment": 0.9990710020065308,
+          "neutral": 0.0006634695455431938,
+          "contradiction": 0.00026548554887995124
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": ">",
+          "value": "50000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата больше 50000.",
+        "label": "entailment",
+        "confidence": 0.998738706111908,
+        "probabilities": {
+          "entailment": 0.998738706111908,
+          "neutral": 0.0009917662246152759,
+          "contradiction": 0.0002695959119591862
+        }
+      }
+    ]
+  },
+  {
+    "id": "T08",
+    "category": "english",
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ],
+    "sql": "SELECT name FROM employees WHERE age >= 30",
+    "text": "Return the names of employees aged at least 30.",
+    "language": "en",
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "The query returns names.",
+        "label": "entailment",
+        "confidence": 0.9687549471855164,
+        "probabilities": {
+          "entailment": 0.9687549471855164,
+          "neutral": 0.029915701597929,
+          "contradiction": 0.0013293062802404165
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "The query retrieves data about employees.",
+        "label": "entailment",
+        "confidence": 0.9822704195976257,
+        "probabilities": {
+          "entailment": 0.9822704195976257,
+          "neutral": 0.01709519326686859,
+          "contradiction": 0.0006344597204588354
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "age",
+          "operator": ">=",
+          "value": "30",
+          "value_type": "number"
+        },
+        "hypothesis": "The query contains the condition: age is at least 30.",
+        "label": "entailment",
+        "confidence": 0.9806416630744934,
+        "probabilities": {
+          "entailment": 0.9806416630744934,
+          "neutral": 0.018174882978200912,
+          "contradiction": 0.0011833551106974483
+        }
+      }
+    ]
+  }
+]

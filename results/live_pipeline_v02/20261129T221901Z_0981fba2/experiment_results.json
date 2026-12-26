@@ -1,0 +1,13 @@
+[
+  {
+    "id": "CUSTOM",
+    "focus": null,
+    "sql": "SELECT name, age FROM employees",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:01.220493+00:00",
+    "text": "Выбираются имена и возраст сотрудников из таблицы.",
+    "generation_call_ms": 15734.154,
+    "status": "generated_only"
+  }
+]

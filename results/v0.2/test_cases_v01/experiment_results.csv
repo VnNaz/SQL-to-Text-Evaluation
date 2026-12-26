@@ -1,0 +1,9 @@
+﻿id,category,total_facts,entailment,neutral,contradiction,coverage,contradiction_rate,unknown_rate,expected_label_matches,fact_label_accuracy
+T01,correct,6,6,0,0,1.0,0.0,0.0,6,1.0
+T02,paraphrase,3,3,0,0,1.0,0.0,0.0,3,1.0
+T03,omission,3,2,1,0,0.6666666666666666,0.0,0.3333333333333333,3,1.0
+T04,wrong_operator,3,2,0,1,0.6666666666666666,0.3333333333333333,0.0,3,1.0
+T05,wrong_order_and_missing_limit,6,4,0,2,0.6666666666666666,0.3333333333333333,0.0,5,0.8333333333333334
+T06,wrong_logic,5,5,0,0,1.0,0.0,0.0,4,0.8
+T07,extra_condition,3,3,0,0,1.0,0.0,0.0,3,1.0
+T08,english,3,3,0,0,1.0,0.0,0.0,3,1.0

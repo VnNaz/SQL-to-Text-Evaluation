@@ -1,0 +1,26 @@
+[
+  {
+    "group": "T01",
+    "sql": "SELECT name, salary FROM employees WHERE salary > 50000 ORDER BY salary DESC LIMIT 10",
+    "lang": "ru",
+    "reference": "Получить имя и зарплату каждого сотрудника, чья зарплата превышает 50000, упорядочить записи от большей зарплаты к меньшей и вернуть максимум 10 строк."
+  },
+  {
+    "group": "T02",
+    "sql": "SELECT name FROM employees WHERE salary > 50000",
+    "lang": "ru",
+    "reference": "Вернуть имена сотрудников, получающих зарплату свыше 50000."
+  },
+  {
+    "group": "T06",
+    "sql": "SELECT name FROM employees WHERE salary > 50000 AND age > 30",
+    "lang": "ru",
+    "reference": "Получить имена сотрудников, одновременно удовлетворяющих двум условиям: зарплата превышает 50000, а возраст превышает 30."
+  },
+  {
+    "group": "T08",
+    "sql": "SELECT name FROM employees WHERE age >= 30",
+    "lang": "en",
+    "reference": "Retrieve the names of employees who are 30 years old or older."
+  }
+]

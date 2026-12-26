@@ -1,0 +1,743 @@
+{
+  "cases": 52,
+  "sql_groups": 13,
+  "correct_texts": 26,
+  "defective_texts": 26,
+  "ranking": {
+    "overall": {
+      "nli_coverage": {
+        "pairs": 52,
+        "wins": 32,
+        "ties": 16,
+        "losses": 4,
+        "ranking_score": 0.7692307692307693,
+        "mean_margin": 0.2077838827838828
+      },
+      "bleu4": {
+        "pairs": 52,
+        "wins": 36,
+        "ties": 6,
+        "losses": 10,
+        "ranking_score": 0.75,
+        "mean_margin": 0.04682399779737203
+      },
+      "rouge1_f1": {
+        "pairs": 52,
+        "wins": 31,
+        "ties": 5,
+        "losses": 16,
+        "ranking_score": 0.6442307692307693,
+        "mean_margin": 0.0663595421170076
+      },
+      "rouge2_f1": {
+        "pairs": 52,
+        "wins": 22,
+        "ties": 21,
+        "losses": 9,
+        "ranking_score": 0.625,
+        "mean_margin": 0.05371473296904446
+      },
+      "rougeL_f1": {
+        "pairs": 52,
+        "wins": 35,
+        "ties": 5,
+        "losses": 12,
+        "ranking_score": 0.7211538461538461,
+        "mean_margin": 0.07111062374026117
+      },
+      "bertscore_f1": {
+        "pairs": 52,
+        "wins": 35,
+        "ties": 0,
+        "losses": 17,
+        "ranking_score": 0.6730769230769231,
+        "mean_margin": 0.027590238131009616
+      }
+    },
+    "by_defect": {
+      "omission": {
+        "nli_coverage": {
+          "pairs": 26,
+          "wins": 19,
+          "ties": 5,
+          "losses": 2,
+          "ranking_score": 0.8269230769230769,
+          "mean_margin": 0.28086080586080586
+        },
+        "bleu4": {
+          "pairs": 26,
+          "wins": 20,
+          "ties": 1,
+          "losses": 5,
+          "ranking_score": 0.7884615384615384,
+          "mean_margin": 0.05530387143318653
+        },
+        "rouge1_f1": {
+          "pairs": 26,
+          "wins": 17,
+          "ties": 1,
+          "losses": 8,
+          "ranking_score": 0.6730769230769231,
+          "mean_margin": 0.08980372545627925
+        },
+        "rouge2_f1": {
+          "pairs": 26,
+          "wins": 12,
+          "ties": 10,
+          "losses": 4,
+          "ranking_score": 0.6538461538461539,
+          "mean_margin": 0.053406338629257595
+        },
+        "rougeL_f1": {
+          "pairs": 26,
+          "wins": 19,
+          "ties": 1,
+          "losses": 6,
+          "ranking_score": 0.75,
+          "mean_margin": 0.09283677209792318
+        },
+        "bertscore_f1": {
+          "pairs": 26,
+          "wins": 20,
+          "ties": 0,
+          "losses": 6,
+          "ranking_score": 0.7692307692307693,
+          "mean_margin": 0.03923848271369934
+        }
+      },
+      "wrong_aggregate": {
+        "nli_coverage": {
+          "pairs": 6,
+          "wins": 4,
+          "ties": 2,
+          "losses": 0,
+          "ranking_score": 0.8333333333333334,
+          "mean_margin": 0.2777777777777778
+        },
+        "bleu4": {
+          "pairs": 6,
+          "wins": 4,
+          "ties": 1,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.05532211762033194
+        },
+        "rouge1_f1": {
+          "pairs": 6,
+          "wins": 3,
+          "ties": 1,
+          "losses": 2,
+          "ranking_score": 0.5833333333333334,
+          "mean_margin": 0.030925202248731642
+        },
+        "rouge2_f1": {
+          "pairs": 6,
+          "wins": 2,
+          "ties": 3,
+          "losses": 1,
+          "ranking_score": 0.5833333333333334,
+          "mean_margin": 0.06581196581196583
+        },
+        "rougeL_f1": {
+          "pairs": 6,
+          "wins": 3,
+          "ties": 1,
+          "losses": 2,
+          "ranking_score": 0.5833333333333334,
+          "mean_margin": 0.030925202248731642
+        },
+        "bertscore_f1": {
+          "pairs": 6,
+          "wins": 5,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.8333333333333334,
+          "mean_margin": 0.02900559703509013
+        }
+      },
+      "wrong_distinct": {
+        "nli_coverage": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.16666666666666669
+        },
+        "bleu4": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.00296600704444229
+        },
+        "rouge1_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.07380952380952381
+        },
+        "rouge2_f1": {
+          "pairs": 2,
+          "wins": 0,
+          "ties": 2,
+          "losses": 0,
+          "ranking_score": 0.5,
+          "mean_margin": 0.0
+        },
+        "rougeL_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.07380952380952381
+        },
+        "bertscore_f1": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.5,
+          "mean_margin": -0.003944188356399536
+        }
+      },
+      "wrong_group": {
+        "nli_coverage": {
+          "pairs": 2,
+          "wins": 0,
+          "ties": 1,
+          "losses": 1,
+          "ranking_score": 0.25,
+          "mean_margin": -0.125
+        },
+        "bleu4": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.08761868741262085
+        },
+        "rouge1_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.17258741258741261
+        },
+        "rouge2_f1": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.125
+        },
+        "rougeL_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.21412587412587414
+        },
+        "bertscore_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.0562615692615509
+        }
+      },
+      "wrong_having": {
+        "nli_coverage": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.30000000000000004
+        },
+        "bleu4": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.05401314258508946
+        },
+        "rouge1_f1": {
+          "pairs": 2,
+          "wins": 0,
+          "ties": 1,
+          "losses": 1,
+          "ranking_score": 0.25,
+          "mean_margin": -0.05681818181818182
+        },
+        "rouge2_f1": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.1
+        },
+        "rougeL_f1": {
+          "pairs": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.0037878787878787845
+        },
+        "bertscore_f1": {
+          "pairs": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "ranking_score": 0.0,
+          "mean_margin": -0.044690489768981934
+        }
+      },
+      "wrong_join": {
+        "nli_coverage": {
+          "pairs": 4,
+          "wins": 0,
+          "ties": 4,
+          "losses": 0,
+          "ranking_score": 0.5,
+          "mean_margin": 0.0
+        },
+        "bleu4": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.030306503107547303
+        },
+        "rouge1_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.1148532361946996
+        },
+        "rouge2_f1": {
+          "pairs": 4,
+          "wins": 2,
+          "ties": 1,
+          "losses": 1,
+          "ranking_score": 0.625,
+          "mean_margin": 0.03456987728713556
+        },
+        "rougeL_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.08072625206771547
+        },
+        "bertscore_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.058694988489151
+        }
+      },
+      "wrong_logic": {
+        "nli_coverage": {
+          "pairs": 2,
+          "wins": 0,
+          "ties": 1,
+          "losses": 1,
+          "ranking_score": 0.25,
+          "mean_margin": -0.09999999999999998
+        },
+        "bleu4": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.12512274253308311
+        },
+        "rouge1_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.15464994775339602
+        },
+        "rouge2_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.15292712066905614
+        },
+        "rougeL_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.12434691745036572
+        },
+        "bertscore_f1": {
+          "pairs": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.052793949842453
+        }
+      },
+      "wrong_operator": {
+        "nli_coverage": {
+          "pairs": 4,
+          "wins": 2,
+          "ties": 2,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.16666666666666669
+        },
+        "bleu4": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.01425322265554993
+        },
+        "rouge1_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "ranking_score": 0.25,
+          "mean_margin": -0.038175876411170526
+        },
+        "rouge2_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 1,
+          "losses": 2,
+          "ranking_score": 0.375,
+          "mean_margin": 0.02291666666666667
+        },
+        "rougeL_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "ranking_score": 0.25,
+          "mean_margin": -0.02822341057635179
+        },
+        "bertscore_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "ranking_score": 0.25,
+          "mean_margin": -0.018622905015945435
+        }
+      },
+      "wrong_order": {
+        "nli_coverage": {
+          "pairs": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "ranking_score": 1.0,
+          "mean_margin": 0.17142857142857137
+        },
+        "bleu4": {
+          "pairs": 4,
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "ranking_score": 0.25,
+          "mean_margin": -0.013166384931089074
+        },
+        "rouge1_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 2,
+          "losses": 1,
+          "ranking_score": 0.5,
+          "mean_margin": -0.01622968226741811
+        },
+        "rouge2_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 2,
+          "losses": 1,
+          "ranking_score": 0.5,
+          "mean_margin": 0.0059822745011245265
+        },
+        "rougeL_f1": {
+          "pairs": 4,
+          "wins": 2,
+          "ties": 2,
+          "losses": 0,
+          "ranking_score": 0.75,
+          "mean_margin": 0.014073348035612193
+        },
+        "bertscore_f1": {
+          "pairs": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "ranking_score": 0.25,
+          "mean_margin": -0.010167941451072693
+        }
+      }
+    },
+    "by_language": {
+      "en": {
+        "nli_coverage": {
+          "pairs": 4,
+          "wins": 2,
+          "ties": 1,
+          "losses": 1,
+          "ranking_score": 0.625,
+          "mean_margin": 0.10000000000000003
+        },
+        "bleu4": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.06888561166471219
+        },
+        "rouge1_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.0772088703123186
+        },
+        "rouge2_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.0574432497013142
+        },
+        "rougeL_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.0469058400092883
+        },
+        "bertscore_f1": {
+          "pairs": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "ranking_score": 0.75,
+          "mean_margin": 0.03221660852432251
+        }
+      },
+      "ru": {
+        "nli_coverage": {
+          "pairs": 48,
+          "wins": 30,
+          "ties": 15,
+          "losses": 3,
+          "ranking_score": 0.78125,
+          "mean_margin": 0.21676587301587302
+        },
+        "bleu4": {
+          "pairs": 48,
+          "wins": 33,
+          "ties": 6,
+          "losses": 9,
+          "ranking_score": 0.75,
+          "mean_margin": 0.04498552997509368
+        },
+        "rouge1_f1": {
+          "pairs": 48,
+          "wins": 28,
+          "ties": 5,
+          "losses": 15,
+          "ranking_score": 0.6354166666666666,
+          "mean_margin": 0.06545543143406503
+        },
+        "rouge2_f1": {
+          "pairs": 48,
+          "wins": 19,
+          "ties": 21,
+          "losses": 8,
+          "ranking_score": 0.6145833333333334,
+          "mean_margin": 0.05340402324135531
+        },
+        "rougeL_f1": {
+          "pairs": 48,
+          "wins": 32,
+          "ties": 5,
+          "losses": 11,
+          "ranking_score": 0.71875,
+          "mean_margin": 0.07312768905117557
+        },
+        "bertscore_f1": {
+          "pairs": 48,
+          "wins": 32,
+          "ties": 0,
+          "losses": 16,
+          "ranking_score": 0.6666666666666666,
+          "mean_margin": 0.027204707264900208
+        }
+      }
+    },
+    "unpaired_groups": []
+  },
+  "nli_warning": {
+    "tp": 17,
+    "fp": 6,
+    "tn": 20,
+    "fn": 9,
+    "precision": 0.7391304347826086,
+    "recall": 0.6538461538461539,
+    "f1": 0.6938775510204082
+  },
+  "mean_scores_by_category": {
+    "correct": {
+      "n": 13,
+      "nli_coverage": 0.9736263736263736,
+      "bleu4": 0.10877283727707165,
+      "rouge1_f1": 0.34598417683066174,
+      "rouge2_f1": 0.11986486280496103,
+      "rougeL_f1": 0.298239764380367,
+      "bertscore_f1": 0.8082846861619216
+    },
+    "omission": {
+      "n": 13,
+      "nli_coverage": 0.6703296703296703,
+      "bleu4": 0.06509639675328072,
+      "rouge1_f1": 0.25414663150577615,
+      "rouge2_f1": 0.07749436113968133,
+      "rougeL_f1": 0.2146812891558184,
+      "bertscore_f1": 0.7612695189622732
+    },
+    "paraphrase": {
+      "n": 13,
+      "nli_coverage": 0.9287545787545788,
+      "bleu4": 0.13202769909586282,
+      "rouge1_f1": 0.34191653709344905,
+      "rouge2_f1": 0.1419365367329168,
+      "rougeL_f1": 0.31679635812711626,
+      "bertscore_f1": 0.7927313171900235
+    },
+    "wrong_aggregate": {
+      "n": 3,
+      "nli_coverage": 0.7222222222222222,
+      "bleu4": 0.06198892054942704,
+      "rouge1_f1": 0.220211161387632,
+      "rouge2_f1": 0.044444444444444446,
+      "rougeL_f1": 0.220211161387632,
+      "bertscore_f1": 0.7906655271848043
+    },
+    "wrong_distinct": {
+      "n": 1,
+      "nli_coverage": 0.6666666666666666,
+      "bleu4": 0.06567274736060397,
+      "rouge1_f1": 0.14285714285714285,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.14285714285714285,
+      "bertscore_f1": 0.7882835865020752
+    },
+    "wrong_group": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.04100530090638893,
+      "rouge1_f1": 0.24,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.16,
+      "bertscore_f1": 0.7303040027618408
+    },
+    "wrong_having": {
+      "n": 1,
+      "nli_coverage": 0.6,
+      "bleu4": 0.03595661140581813,
+      "rouge1_f1": 0.36363636363636365,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.24242424242424243,
+      "bertscore_f1": 0.8296513557434082
+    },
+    "wrong_join": {
+      "n": 2,
+      "nli_coverage": 1.0,
+      "bleu4": 0.09556077051167758,
+      "rouge1_f1": 0.17045454545454547,
+      "rouge2_f1": 0.10526315789473684,
+      "rougeL_f1": 0.17045454545454547,
+      "bertscore_f1": 0.7135670781135559
+    },
+    "wrong_logic": {
+      "n": 1,
+      "nli_coverage": 1.0,
+      "bleu4": 0.07158561577277534,
+      "rouge1_f1": 0.36363636363636365,
+      "rouge2_f1": 0.12903225806451613,
+      "rougeL_f1": 0.36363636363636365,
+      "bertscore_f1": 0.767029881477356
+    },
+    "wrong_operator": {
+      "n": 2,
+      "nli_coverage": 0.8333333333333333,
+      "bleu4": 0.07641015053190808,
+      "rouge1_f1": 0.47058823529411764,
+      "rouge2_f1": 0.06666666666666667,
+      "rougeL_f1": 0.35294117647058826,
+      "bertscore_f1": 0.8378451466560364
+    },
+    "wrong_order": {
+      "n": 2,
+      "nli_coverage": 0.7571428571428571,
+      "bleu4": 0.16130049657139375,
+      "rouge1_f1": 0.4303030303030303,
+      "rouge2_f1": 0.19659160073037127,
+      "rougeL_f1": 0.3696969696969697,
+      "bertscore_f1": 0.8046341240406036
+    }
+  },
+  "protocol": {
+    "bleu": "sentence BLEU-4, effective order, exponential smoothing, Unicode words/numbers, casefold, no punctuation",
+    "rouge": "ROUGE-1/2/L F1, same Unicode tokens, no stemming",
+    "bertscore": {
+      "model": "bert-base-multilingual-cased",
+      "layers": 9,
+      "idf": false,
+      "rescale": false,
+      "hash": "bert-base-multilingual-cased_L9_no-idf_version=0.3.12(hug_trans=4.57.6)",
+      "package": "0.3.13",
+      "transformers": "4.57.6",
+      "torch": "2.15.0"
+    },
+    "ranking": "same SQL/language, correct vs defective; wins=1 ties=0.5 losses=0; abs margin <=1e-8 is a tie",
+    "sha256": {
+      "dataset": "af54b6c888838f79c089e68a68a82a7a7afb3d91869679030368dc3317a72de6",
+      "references": "06cf3175e4f9ef51f29e755dea0750b637a914b1b2a9a56c310bd27307262241",
+      "nli_results": "ed2cbc1c0a7cdd1f49e1e1e16eabb649b7c1967e51ee74bcc536dba9c17c0710"
+    }
+  }
+}

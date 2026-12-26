@@ -1,0 +1,7 @@
+﻿id,method,sql,text,fact_id,fact_type,fact_json,hypothesis,expected_label,notes
+CUSTOM,rule_based,"SELECT name, age FROM employees","Выбрать name, age из таблицы employees.",F1,SELECT,"{""id"": ""F1"", ""type"": ""SELECT"", ""column"": ""name""}",Выбираются имена.,,
+CUSTOM,rule_based,"SELECT name, age FROM employees","Выбрать name, age из таблицы employees.",F2,SELECT,"{""id"": ""F2"", ""type"": ""SELECT"", ""column"": ""age""}",Выбирается столбец «возраст».,,
+CUSTOM,rule_based,"SELECT name, age FROM employees","Выбрать name, age из таблицы employees.",F3,SOURCE,"{""id"": ""F3"", ""type"": ""SOURCE"", ""table"": ""employees""}",Запрос выбирает данные о сотрудниках.,,
+CUSTOM,llm,"SELECT name, age FROM employees",Выбираются имена и возраст сотрудников из таблицы.,F1,SELECT,"{""id"": ""F1"", ""type"": ""SELECT"", ""column"": ""name""}",Выбираются имена.,,
+CUSTOM,llm,"SELECT name, age FROM employees",Выбираются имена и возраст сотрудников из таблицы.,F2,SELECT,"{""id"": ""F2"", ""type"": ""SELECT"", ""column"": ""age""}",Выбирается столбец «возраст».,,
+CUSTOM,llm,"SELECT name, age FROM employees",Выбираются имена и возраст сотрудников из таблицы.,F3,SOURCE,"{""id"": ""F3"", ""type"": ""SOURCE"", ""table"": ""employees""}",Запрос выбирает данные о сотрудниках.,,

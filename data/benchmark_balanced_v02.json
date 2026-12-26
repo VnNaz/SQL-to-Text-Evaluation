@@ -1,0 +1,664 @@
+[
+  {
+    "group_id": "C01",
+    "lang": "ru",
+    "sql": "SELECT city FROM clients",
+    "target": {
+      "type": "SELECT",
+      "column": "city"
+    },
+    "variants": [
+      {
+        "id": "C01_E",
+        "expected": "entailment",
+        "text": "Вывести города клиентов."
+      },
+      {
+        "id": "C01_N",
+        "expected": "neutral",
+        "text": "Получить данные о клиентах."
+      },
+      {
+        "id": "C01_C",
+        "expected": "contradiction",
+        "text": "Вывести только возраст клиентов вместо города."
+      }
+    ]
+  },
+  {
+    "group_id": "C02",
+    "lang": "en",
+    "sql": "SELECT status FROM orders",
+    "target": {
+      "type": "SELECT",
+      "column": "status"
+    },
+    "variants": [
+      {
+        "id": "C02_E",
+        "expected": "entailment",
+        "text": "Return the status column for orders."
+      },
+      {
+        "id": "C02_N",
+        "expected": "neutral",
+        "text": "Retrieve information about orders."
+      },
+      {
+        "id": "C02_C",
+        "expected": "contradiction",
+        "text": "Return only the order amount, not the status."
+      }
+    ]
+  },
+  {
+    "group_id": "C03",
+    "lang": "ru",
+    "sql": "SELECT name FROM clients",
+    "target": {
+      "type": "SOURCE",
+      "table": "clients"
+    },
+    "variants": [
+      {
+        "id": "C03_E",
+        "expected": "entailment",
+        "text": "Вывести имена клиентов."
+      },
+      {
+        "id": "C03_N",
+        "expected": "neutral",
+        "text": "Вывести имена."
+      },
+      {
+        "id": "C03_C",
+        "expected": "contradiction",
+        "text": "Вывести имена сотрудников, а не клиентов."
+      }
+    ]
+  },
+  {
+    "group_id": "C04",
+    "lang": "en",
+    "sql": "SELECT amount FROM orders",
+    "target": {
+      "type": "SOURCE",
+      "table": "orders"
+    },
+    "variants": [
+      {
+        "id": "C04_E",
+        "expected": "entailment",
+        "text": "Retrieve the amounts of orders."
+      },
+      {
+        "id": "C04_N",
+        "expected": "neutral",
+        "text": "Retrieve the amount values."
+      },
+      {
+        "id": "C04_C",
+        "expected": "contradiction",
+        "text": "Retrieve the amounts of client records instead of orders."
+      }
+    ]
+  },
+  {
+    "group_id": "C05",
+    "lang": "ru",
+    "sql": "SELECT name FROM employees WHERE age <= 45",
+    "target": {
+      "type": "FILTER",
+      "column": "age",
+      "operator": "<=",
+      "value": "45",
+      "value_type": "number"
+    },
+    "variants": [
+      {
+        "id": "C05_E",
+        "expected": "entailment",
+        "text": "Вывести имена сотрудников в возрасте не старше 45 лет."
+      },
+      {
+        "id": "C05_N",
+        "expected": "neutral",
+        "text": "Вывести имена сотрудников."
+      },
+      {
+        "id": "C05_C",
+        "expected": "contradiction",
+        "text": "Вывести имена сотрудников старше 45 лет."
+      }
+    ]
+  },
+  {
+    "group_id": "C06",
+    "lang": "en",
+    "sql": "SELECT amount FROM orders WHERE status = 'paid'",
+    "target": {
+      "type": "FILTER",
+      "column": "status",
+      "operator": "=",
+      "value": "paid",
+      "value_type": "string"
+    },
+    "variants": [
+      {
+        "id": "C06_E",
+        "expected": "entailment",
+        "text": "Return order amounts for orders with status paid."
+      },
+      {
+        "id": "C06_N",
+        "expected": "neutral",
+        "text": "Return order amounts."
+      },
+      {
+        "id": "C06_C",
+        "expected": "contradiction",
+        "text": "Return order amounts only for orders whose status is not paid."
+      }
+    ]
+  },
+  {
+    "group_id": "C07",
+    "lang": "ru",
+    "sql": "SELECT name FROM employees WHERE age > 25 AND salary >= 60000",
+    "target": {
+      "type": "LOGIC",
+      "operator": "AND",
+      "operands": [
+        "F3",
+        "F4"
+      ]
+    },
+    "variants": [
+      {
+        "id": "C07_E",
+        "expected": "entailment",
+        "text": "Вывести имена сотрудников, у которых одновременно возраст больше 25 лет и зарплата не меньше 60000."
+      },
+      {
+        "id": "C07_N",
+        "expected": "neutral",
+        "text": "Вывести имена сотрудников. Условия отбора: возраст больше 25 лет; зарплата не меньше 60000. Способ объединения условий не указан."
+      },
+      {
+        "id": "C07_C",
+        "expected": "contradiction",
+        "text": "Вывести имена сотрудников, у которых возраст больше 25 лет или зарплата не меньше 60000; достаточно одного условия."
+      }
+    ]
+  },
+  {
+    "group_id": "C08",
+    "lang": "en",
+    "sql": "SELECT name FROM employees WHERE age > 65 OR salary < 40000",
+    "target": {
+      "type": "LOGIC",
+      "operator": "OR",
+      "operands": [
+        "F3",
+        "F4"
+      ]
+    },
+    "variants": [
+      {
+        "id": "C08_E",
+        "expected": "entailment",
+        "text": "Return employee names if age is greater than 65 or salary is below 40000; either condition is sufficient."
+      },
+      {
+        "id": "C08_N",
+        "expected": "neutral",
+        "text": "Return employee names using these selection criteria: age greater than 65; salary below 40000. The way the criteria are combined is unspecified."
+      },
+      {
+        "id": "C08_C",
+        "expected": "contradiction",
+        "text": "Return employee names only if both conditions hold simultaneously: age greater than 65 and salary below 40000."
+      }
+    ]
+  },
+  {
+    "group_id": "C09",
+    "lang": "ru",
+    "sql": "SELECT DISTINCT department FROM employees",
+    "target": {
+      "type": "DISTINCT"
+    },
+    "variants": [
+      {
+        "id": "C09_E",
+        "expected": "entailment",
+        "text": "Вывести отделы сотрудников без повторяющихся строк."
+      },
+      {
+        "id": "C09_N",
+        "expected": "neutral",
+        "text": "Вывести отделы сотрудников."
+      },
+      {
+        "id": "C09_C",
+        "expected": "contradiction",
+        "text": "Вывести отделы сотрудников, сохраняя все повторяющиеся строки без удаления дубликатов."
+      }
+    ]
+  },
+  {
+    "group_id": "C10",
+    "lang": "en",
+    "sql": "SELECT DISTINCT status FROM orders",
+    "target": {
+      "type": "DISTINCT"
+    },
+    "variants": [
+      {
+        "id": "C10_E",
+        "expected": "entailment",
+        "text": "Return unique order statuses, removing duplicate rows."
+      },
+      {
+        "id": "C10_N",
+        "expected": "neutral",
+        "text": "Return order statuses."
+      },
+      {
+        "id": "C10_C",
+        "expected": "contradiction",
+        "text": "Return order statuses with duplicate rows retained."
+      }
+    ]
+  },
+  {
+    "group_id": "C11",
+    "lang": "ru",
+    "sql": "SELECT MAX(salary) FROM employees",
+    "target": {
+      "type": "AGGREGATE",
+      "function": "MAX",
+      "column": "salary"
+    },
+    "variants": [
+      {
+        "id": "C11_E",
+        "expected": "entailment",
+        "text": "Найти максимальную зарплату сотрудников."
+      },
+      {
+        "id": "C11_N",
+        "expected": "neutral",
+        "text": "Рассчитать показатель по зарплатам сотрудников."
+      },
+      {
+        "id": "C11_C",
+        "expected": "contradiction",
+        "text": "Найти минимальную зарплату сотрудников вместо максимальной."
+      }
+    ]
+  },
+  {
+    "group_id": "C12",
+    "lang": "en",
+    "sql": "SELECT COUNT(amount) FROM orders",
+    "target": {
+      "type": "AGGREGATE",
+      "function": "COUNT",
+      "column": "amount"
+    },
+    "variants": [
+      {
+        "id": "C12_E",
+        "expected": "entailment",
+        "text": "Count the non-null order amount values."
+      },
+      {
+        "id": "C12_N",
+        "expected": "neutral",
+        "text": "Compute a summary statistic for order amounts."
+      },
+      {
+        "id": "C12_C",
+        "expected": "contradiction",
+        "text": "Compute the sum of order amounts rather than their count."
+      }
+    ]
+  },
+  {
+    "group_id": "C13",
+    "lang": "ru",
+    "sql": "SELECT e.name, d.department_name FROM employees e RIGHT JOIN departments d ON e.department_id=d.id",
+    "target": {
+      "type": "JOIN",
+      "table": "departments",
+      "left_table": "employees",
+      "join_type": "RIGHT",
+      "left": "employees.department_id",
+      "right": "departments.id",
+      "operator": "="
+    },
+    "variants": [
+      {
+        "id": "C13_E",
+        "expected": "entailment",
+        "text": "Вывести имена сотрудников и названия отделов, соединяя таблицы по равенству employees.department_id и departments.id правым соединением с сохранением всех отделов."
+      },
+      {
+        "id": "C13_N",
+        "expected": "neutral",
+        "text": "Вывести имена сотрудников и названия отделов, соединяя таблицы по равенству employees.department_id и departments.id."
+      },
+      {
+        "id": "C13_C",
+        "expected": "contradiction",
+        "text": "Вывести имена сотрудников и названия отделов, используя внутреннее соединение по равенству employees.department_id и departments.id, только для совпадающих строк."
+      }
+    ]
+  },
+  {
+    "group_id": "C14",
+    "lang": "en",
+    "sql": "SELECT e.name, d.department_name FROM employees e FULL OUTER JOIN departments d ON e.department_id=d.id",
+    "target": {
+      "type": "JOIN",
+      "table": "departments",
+      "left_table": "employees",
+      "join_type": "FULL",
+      "left": "employees.department_id",
+      "right": "departments.id",
+      "operator": "="
+    },
+    "variants": [
+      {
+        "id": "C14_E",
+        "expected": "entailment",
+        "text": "Return employee names and department names using a full outer join of employees and departments on employees.department_id = departments.id, retaining all rows from both tables."
+      },
+      {
+        "id": "C14_N",
+        "expected": "neutral",
+        "text": "Return employee names and department names by joining employees and departments on employees.department_id = departments.id."
+      },
+      {
+        "id": "C14_C",
+        "expected": "contradiction",
+        "text": "Return employee names and department names using an inner join of employees and departments on employees.department_id = departments.id, retaining only matching rows."
+      }
+    ]
+  },
+  {
+    "group_id": "C15",
+    "lang": "ru",
+    "sql": "SELECT city, COUNT(*) FROM clients GROUP BY city",
+    "target": {
+      "type": "GROUP_BY",
+      "columns": [
+        "city"
+      ]
+    },
+    "variants": [
+      {
+        "id": "C15_E",
+        "expected": "entailment",
+        "text": "Вывести города клиентов и число строк, сгруппировав результаты по городу."
+      },
+      {
+        "id": "C15_N",
+        "expected": "neutral",
+        "text": "Вывести города клиентов и количество строк."
+      },
+      {
+        "id": "C15_C",
+        "expected": "contradiction",
+        "text": "Сгруппировать клиентов по возрасту, а не по городу, и вывести возраст и количество строк для каждой группы."
+      }
+    ]
+  },
+  {
+    "group_id": "C16",
+    "lang": "en",
+    "sql": "SELECT status, SUM(amount) FROM orders GROUP BY status",
+    "target": {
+      "type": "GROUP_BY",
+      "columns": [
+        "status"
+      ]
+    },
+    "variants": [
+      {
+        "id": "C16_E",
+        "expected": "entailment",
+        "text": "Return order statuses and total amounts, grouping results by status."
+      },
+      {
+        "id": "C16_N",
+        "expected": "neutral",
+        "text": "Return order statuses and total amounts."
+      },
+      {
+        "id": "C16_C",
+        "expected": "contradiction",
+        "text": "Group orders by amount instead of status and return the amount and total amount for each group."
+      }
+    ]
+  },
+  {
+    "group_id": "C17",
+    "lang": "ru",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) >= 70000",
+    "target": {
+      "type": "HAVING",
+      "function": "AVG",
+      "column": "salary",
+      "operator": ">=",
+      "value": "70000",
+      "value_type": "number"
+    },
+    "variants": [
+      {
+        "id": "C17_E",
+        "expected": "entailment",
+        "text": "Вывести отделы сотрудников и среднюю зарплату в каждом отделе, оставив группы со средней зарплатой не меньше 70000."
+      },
+      {
+        "id": "C17_N",
+        "expected": "neutral",
+        "text": "Вывести отделы сотрудников и среднюю зарплату в каждом отделе."
+      },
+      {
+        "id": "C17_C",
+        "expected": "contradiction",
+        "text": "Вывести отделы сотрудников и среднюю зарплату в каждом отделе, оставив только группы со средней зарплатой меньше 70000."
+      }
+    ]
+  },
+  {
+    "group_id": "C18",
+    "lang": "en",
+    "sql": "SELECT city, COUNT(*) FROM clients GROUP BY city HAVING COUNT(*) <= 12",
+    "target": {
+      "type": "HAVING",
+      "function": "COUNT",
+      "column": "*",
+      "operator": "<=",
+      "value": "12",
+      "value_type": "number"
+    },
+    "variants": [
+      {
+        "id": "C18_E",
+        "expected": "entailment",
+        "text": "Return client cities and row counts per city, retaining only groups with at most 12 rows."
+      },
+      {
+        "id": "C18_N",
+        "expected": "neutral",
+        "text": "Return client cities and row counts per city."
+      },
+      {
+        "id": "C18_C",
+        "expected": "contradiction",
+        "text": "Return client cities and row counts per city, retaining only groups with more than 12 rows."
+      }
+    ]
+  },
+  {
+    "group_id": "C19",
+    "lang": "ru",
+    "sql": "SELECT name, age FROM clients ORDER BY age ASC",
+    "target": {
+      "type": "ORDER_BY",
+      "column": "age",
+      "direction": "ASC"
+    },
+    "variants": [
+      {
+        "id": "C19_E",
+        "expected": "entailment",
+        "text": "Вывести имена и возраст клиентов, отсортировав результаты по возрасту по возрастанию."
+      },
+      {
+        "id": "C19_N",
+        "expected": "neutral",
+        "text": "Вывести имена и возраст клиентов."
+      },
+      {
+        "id": "C19_C",
+        "expected": "contradiction",
+        "text": "Вывести имена и возраст клиентов, отсортировав результаты по возрасту по убыванию."
+      }
+    ]
+  },
+  {
+    "group_id": "C20",
+    "lang": "en",
+    "sql": "SELECT status, amount FROM orders ORDER BY amount DESC",
+    "target": {
+      "type": "ORDER_BY",
+      "column": "amount",
+      "direction": "DESC"
+    },
+    "variants": [
+      {
+        "id": "C20_E",
+        "expected": "entailment",
+        "text": "Return order statuses and amounts, sorted by amount in descending order."
+      },
+      {
+        "id": "C20_N",
+        "expected": "neutral",
+        "text": "Return order statuses and amounts."
+      },
+      {
+        "id": "C20_C",
+        "expected": "contradiction",
+        "text": "Return order statuses and amounts, sorted by amount in ascending order."
+      }
+    ]
+  },
+  {
+    "group_id": "C21",
+    "lang": "ru",
+    "sql": "SELECT name FROM employees WHERE salary > 42000 LIMIT 8",
+    "target": {
+      "type": "LIMIT",
+      "value": 8
+    },
+    "variants": [
+      {
+        "id": "C21_E",
+        "expected": "entailment",
+        "text": "Вывести имена сотрудников с зарплатой больше 42000, ограничив количество результатов до 8."
+      },
+      {
+        "id": "C21_N",
+        "expected": "neutral",
+        "text": "Вывести имена сотрудников с зарплатой больше 42000."
+      },
+      {
+        "id": "C21_C",
+        "expected": "contradiction",
+        "text": "Вывести имена сотрудников с зарплатой больше 42000, установив максимальное число результатов равным 15."
+      }
+    ]
+  },
+  {
+    "group_id": "C22",
+    "lang": "en",
+    "sql": "SELECT status FROM orders LIMIT 6",
+    "target": {
+      "type": "LIMIT",
+      "value": 6
+    },
+    "variants": [
+      {
+        "id": "C22_E",
+        "expected": "entailment",
+        "text": "Return order statuses with a maximum result size of 6 rows."
+      },
+      {
+        "id": "C22_N",
+        "expected": "neutral",
+        "text": "Return order statuses."
+      },
+      {
+        "id": "C22_C",
+        "expected": "contradiction",
+        "text": "Return order statuses with a maximum result size of 18 rows."
+      }
+    ]
+  },
+  {
+    "group_id": "C23",
+    "lang": "ru",
+    "sql": "SELECT name FROM clients ORDER BY name ASC OFFSET 7",
+    "target": {
+      "type": "OFFSET",
+      "value": 7
+    },
+    "variants": [
+      {
+        "id": "C23_E",
+        "expected": "entailment",
+        "text": "Вывести имена клиентов по возрастанию имени, пропустив первые 7 строк."
+      },
+      {
+        "id": "C23_N",
+        "expected": "neutral",
+        "text": "Вывести имена клиентов по возрастанию имени."
+      },
+      {
+        "id": "C23_C",
+        "expected": "contradiction",
+        "text": "Вывести имена клиентов по возрастанию имени, пропустив первые 11 строк."
+      }
+    ]
+  },
+  {
+    "group_id": "C24",
+    "lang": "en",
+    "sql": "SELECT amount FROM orders WHERE amount > 200 ORDER BY amount DESC OFFSET 3",
+    "target": {
+      "type": "OFFSET",
+      "value": 3
+    },
+    "variants": [
+      {
+        "id": "C24_E",
+        "expected": "entailment",
+        "text": "Return order amounts greater than 200 in descending order, skipping the first 3 rows."
+      },
+      {
+        "id": "C24_N",
+        "expected": "neutral",
+        "text": "Return order amounts greater than 200 in descending order."
+      },
+      {
+        "id": "C24_C",
+        "expected": "contradiction",
+        "text": "Return order amounts greater than 200 in descending order, skipping the first 9 rows."
+      }
+    ]
+  }
+]

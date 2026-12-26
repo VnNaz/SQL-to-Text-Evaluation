@@ -1,0 +1,974 @@
+[
+  {
+    "id": "B01_01",
+    "category": "correct",
+    "sql": "SELECT age FROM clients WHERE age >= 18",
+    "text": "Вывести возраст клиентов не младше 18 лет.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B01_02",
+    "category": "paraphrase",
+    "sql": "SELECT age FROM clients WHERE age >= 18",
+    "text": "Получить данные о возрасте клиентов, которым исполнилось 18 лет или больше.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B01_03",
+    "category": "omission",
+    "sql": "SELECT age FROM clients WHERE age >= 18",
+    "text": "Вывести возраст клиентов.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B01_04",
+    "category": "wrong_operator",
+    "sql": "SELECT age FROM clients WHERE age >= 18",
+    "text": "Вывести возраст клиентов младше 18 лет.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B02_01",
+    "category": "correct",
+    "sql": "SELECT DISTINCT city FROM clients",
+    "text": "Вывести города клиентов без повторений.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "DISTINCT"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B02_02",
+    "category": "paraphrase",
+    "sql": "SELECT DISTINCT city FROM clients",
+    "text": "Получить список уникальных городов, в которых находятся клиенты.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "DISTINCT"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B02_03",
+    "category": "omission",
+    "sql": "SELECT DISTINCT city FROM clients",
+    "text": "Вывести города клиентов.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "DISTINCT"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B02_04",
+    "category": "wrong_distinct",
+    "sql": "SELECT DISTINCT city FROM clients",
+    "text": "Вывести города клиентов, сохраняя все повторяющиеся строки.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "DISTINCT"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B03_01",
+    "category": "correct",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "text": "Подсчитать количество строк с заказами.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B03_02",
+    "category": "paraphrase",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "text": "Определить общее число записей о заказах.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B03_03",
+    "category": "omission",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "text": "Получить сведения о заказах.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "neutral",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B03_04",
+    "category": "wrong_aggregate",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "text": "Вместо подсчёта строк вычислить сумму стоимости заказов.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "contradiction",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B04_01",
+    "category": "correct",
+    "sql": "SELECT AVG(salary) FROM employees",
+    "text": "Вычислить среднюю зарплату сотрудников.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B04_02",
+    "category": "paraphrase",
+    "sql": "SELECT AVG(salary) FROM employees",
+    "text": "Определить среднее значение заработной платы работников.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B04_03",
+    "category": "omission",
+    "sql": "SELECT AVG(salary) FROM employees",
+    "text": "Получить сведения о сотрудниках.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "neutral",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B04_04",
+    "category": "wrong_aggregate",
+    "sql": "SELECT AVG(salary) FROM employees",
+    "text": "Вычислить максимальную зарплату сотрудников вместо средней.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "contradiction",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B05_01",
+    "category": "correct",
+    "sql": "SELECT SUM(amount) FROM orders WHERE amount > 100",
+    "text": "Вычислить сумму стоимости заказов, стоимость которых превышает 100.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B05_02",
+    "category": "paraphrase",
+    "sql": "SELECT SUM(amount) FROM orders WHERE amount > 100",
+    "text": "Суммировать значения amount для заказов с суммой больше 100.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B05_03",
+    "category": "omission",
+    "sql": "SELECT SUM(amount) FROM orders WHERE amount > 100",
+    "text": "Вычислить сумму стоимости заказов.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B05_04",
+    "category": "wrong_operator",
+    "sql": "SELECT SUM(amount) FROM orders WHERE amount > 100",
+    "text": "Вычислить сумму стоимости заказов, стоимость которых меньше 100.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "SOURCE",
+      "FILTER"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B06_01",
+    "category": "correct",
+    "sql": "SELECT MIN(age), MAX(age) FROM employees",
+    "text": "Вычислить минимальный и максимальный возраст сотрудников.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B06_02",
+    "category": "paraphrase",
+    "sql": "SELECT MIN(age), MAX(age) FROM employees",
+    "text": "Найти наименьшее и наибольшее значение возраста работников.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B06_03",
+    "category": "omission",
+    "sql": "SELECT MIN(age), MAX(age) FROM employees",
+    "text": "Найти минимальный возраст сотрудников.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "neutral",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B06_04",
+    "category": "wrong_aggregate",
+    "sql": "SELECT MIN(age), MAX(age) FROM employees",
+    "text": "Найти минимальный и средний возраст сотрудников вместо максимального.",
+    "lang": "ru",
+    "expected_types": [
+      "AGGREGATE",
+      "AGGREGATE",
+      "SOURCE"
+    ],
+    "expected": [
+      "entailment",
+      "contradiction",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B07_01",
+    "category": "correct",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department",
+    "text": "Вывести отделы сотрудников и количество строк в каждом отделе.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B07_02",
+    "category": "paraphrase",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department",
+    "text": "Сгруппировать сотрудников по отделам и вывести название отдела и число записей в группе.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B07_03",
+    "category": "omission",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department",
+    "text": "Вывести отдел сотрудников и подсчитать количество строк; способ группировки не уточняется.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B07_04",
+    "category": "wrong_group",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department",
+    "text": "Вывести отдел сотрудников и количество строк, группируя записи по возрасту вместо отдела.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B08_01",
+    "category": "correct",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5",
+    "text": "Вывести отделы сотрудников и количество строк в каждом отделе, оставив группы с числом строк больше 5.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "HAVING"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B08_02",
+    "category": "paraphrase",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5",
+    "text": "Сгруппировать работников по отделам, показать отдел и число записей; выбрать группы, содержащие более пяти строк.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "HAVING"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B08_03",
+    "category": "omission",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5",
+    "text": "Вывести отделы сотрудников и количество строк в каждом отделе.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "HAVING"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B08_04",
+    "category": "wrong_having",
+    "sql": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5",
+    "text": "Вывести отделы сотрудников и количество строк в каждом отделе, оставив группы с числом строк меньше 5.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "HAVING"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B09_01",
+    "category": "correct",
+    "sql": "SELECT e.name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id=d.id",
+    "text": "Вывести имена сотрудников и названия отделов, соединяя таблицы сотрудников и отделов по равенству идентификатора отдела сотрудника и идентификатора отдела, только для совпадающих строк.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B09_02",
+    "category": "paraphrase",
+    "sql": "SELECT e.name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id=d.id",
+    "text": "Получить имена работников и названия отделов из employees и departments с помощью INNER JOIN по employees.department_id = departments.id.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B09_03",
+    "category": "omission",
+    "sql": "SELECT e.name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id=d.id",
+    "text": "Вывести имена сотрудников и названия отделов из данных о сотрудниках.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B09_04",
+    "category": "wrong_join",
+    "sql": "SELECT e.name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id=d.id",
+    "text": "Вывести имена сотрудников и названия отделов, выполнив LEFT JOIN по равенству employees.department_id и departments.id, сохранив также сотрудников без совпадений.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B10_01",
+    "category": "correct",
+    "sql": "SELECT e.name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id=d.id",
+    "text": "Вывести имена сотрудников и названия отделов через левое соединение по равенству employees.department_id и departments.id, сохраняя всех сотрудников.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B10_02",
+    "category": "paraphrase",
+    "sql": "SELECT e.name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id=d.id",
+    "text": "Получить имена всех работников и названия соответствующих отделов, включая работников без совпадающего отдела; сопоставить идентификатор отдела сотрудника с идентификатором отдела.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B10_03",
+    "category": "omission",
+    "sql": "SELECT e.name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id=d.id",
+    "text": "Вывести имена сотрудников и названия отделов из данных о сотрудниках.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B10_04",
+    "category": "wrong_join",
+    "sql": "SELECT e.name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id=d.id",
+    "text": "Вывести имена сотрудников и названия отделов через INNER JOIN по employees.department_id = departments.id, сохранив только совпадающие строки.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "JOIN"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B11_01",
+    "category": "correct",
+    "sql": "SELECT name, age FROM clients ORDER BY age DESC, name ASC LIMIT 10 OFFSET 20",
+    "text": "Вывести имена и возраст клиентов, отсортировать сначала по возрасту по убыванию, затем по имени по возрастанию, пропустить первые 20 строк и вернуть не более 10 строк.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "ORDER_BY",
+      "ORDER_BY",
+      "LIMIT",
+      "OFFSET"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B11_02",
+    "category": "paraphrase",
+    "sql": "SELECT name, age FROM clients ORDER BY age DESC, name ASC LIMIT 10 OFFSET 20",
+    "text": "Получить имена и возраст клиентов: основной ключ сортировки — возраст от большего к меньшему, второй — имя по возрастанию; после пропуска 20 записей выбрать максимум 10.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "ORDER_BY",
+      "ORDER_BY",
+      "LIMIT",
+      "OFFSET"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B11_03",
+    "category": "omission",
+    "sql": "SELECT name, age FROM clients ORDER BY age DESC, name ASC LIMIT 10 OFFSET 20",
+    "text": "Вывести имена и возраст клиентов, отсортировать сначала по возрасту по убыванию, затем по имени по возрастанию и вернуть не более 10 строк.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "ORDER_BY",
+      "ORDER_BY",
+      "LIMIT",
+      "OFFSET"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B11_04",
+    "category": "wrong_order",
+    "sql": "SELECT name, age FROM clients ORDER BY age DESC, name ASC LIMIT 10 OFFSET 20",
+    "text": "Вывести имена и возраст клиентов, отсортировать сначала по возрасту по возрастанию, затем по имени по возрастанию, пропустить первые 20 строк и вернуть не более 10 строк.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "SELECT",
+      "SOURCE",
+      "ORDER_BY",
+      "ORDER_BY",
+      "LIMIT",
+      "OFFSET"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B12_01",
+    "category": "correct",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department ORDER BY AVG(salary) DESC",
+    "text": "Вывести отделы сотрудников и среднюю зарплату в каждом отделе, отсортировав группы по средней зарплате по убыванию.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "ORDER_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B12_02",
+    "category": "paraphrase",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department ORDER BY AVG(salary) DESC",
+    "text": "Сгруппировать работников по отделам, показать отдел и среднее значение зарплаты, упорядочить группы от наибольшей средней зарплаты к наименьшей.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "ORDER_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B12_03",
+    "category": "omission",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department ORDER BY AVG(salary) DESC",
+    "text": "Вывести отделы сотрудников и среднюю зарплату в каждом отделе.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "ORDER_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B12_04",
+    "category": "wrong_order",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department ORDER BY AVG(salary) DESC",
+    "text": "Вывести отделы сотрудников и среднюю зарплату в каждом отделе, отсортировав группы по средней зарплате по возрастанию.",
+    "lang": "ru",
+    "expected_types": [
+      "SELECT",
+      "AGGREGATE",
+      "SOURCE",
+      "GROUP_BY",
+      "ORDER_BY"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "B13_01",
+    "category": "correct",
+    "sql": "SELECT name FROM clients WHERE age > 30 AND age < 60",
+    "text": "Return client names where age is greater than 30 and less than 60; both conditions must hold.",
+    "lang": "en",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER",
+      "FILTER",
+      "LOGIC"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B13_02",
+    "category": "paraphrase",
+    "sql": "SELECT name FROM clients WHERE age > 30 AND age < 60",
+    "text": "Retrieve the names of clients strictly between the ages of 30 and 60.",
+    "lang": "en",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER",
+      "FILTER",
+      "LOGIC"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment"
+    ]
+  },
+  {
+    "id": "B13_03",
+    "category": "omission",
+    "sql": "SELECT name FROM clients WHERE age > 30 AND age < 60",
+    "text": "Return the names of clients whose age is greater than 30.",
+    "lang": "en",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER",
+      "FILTER",
+      "LOGIC"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "neutral",
+      "neutral"
+    ]
+  },
+  {
+    "id": "B13_04",
+    "category": "wrong_logic",
+    "sql": "SELECT name FROM clients WHERE age > 30 AND age < 60",
+    "text": "Return client names where age is greater than 30 or less than 60; either condition is sufficient.",
+    "lang": "en",
+    "expected_types": [
+      "SELECT",
+      "SOURCE",
+      "FILTER",
+      "FILTER",
+      "LOGIC"
+    ],
+    "expected": [
+      "entailment",
+      "entailment",
+      "entailment",
+      "entailment",
+      "contradiction"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {"id":"T01","category":"correct","sql":"SELECT name, salary FROM employees WHERE salary > 50000 ORDER BY salary DESC LIMIT 10","text":"Вывести имена и зарплаты сотрудников с зарплатой больше 50000, отсортированные по убыванию зарплаты, не более 10 результатов.","lang":"ru","expected":["entailment","entailment","entailment","entailment","entailment","entailment"]},
+  {"id":"T02","category":"paraphrase","sql":"SELECT name FROM employees WHERE salary > 50000","text":"Получить имена работников, получающих более 50000.","lang":"ru","expected":["entailment","entailment","entailment"]},
+  {"id":"T03","category":"omission","sql":"SELECT name FROM employees WHERE salary > 50000","text":"Вывести имена сотрудников.","lang":"ru","expected":["entailment","entailment","neutral"]},
+  {"id":"T04","category":"wrong_operator","sql":"SELECT name FROM employees WHERE salary > 50000","text":"Вывести имена сотрудников с зарплатой меньше 50000.","lang":"ru","expected":["entailment","entailment","contradiction"]},
+  {"id":"T05","category":"wrong_order_and_missing_limit","sql":"SELECT name, salary FROM employees WHERE salary > 50000 ORDER BY salary DESC LIMIT 10","text":"Вывести имена и зарплаты сотрудников с зарплатой больше 50000, отсортированные по возрастанию зарплаты.","lang":"ru","expected":["entailment","entailment","entailment","entailment","contradiction","neutral"]},
+  {"id":"T06","category":"wrong_logic","sql":"SELECT name FROM employees WHERE salary > 50000 AND age > 30","text":"Вывести имена сотрудников, у которых зарплата больше 50000 или возраст больше 30.","lang":"ru","expected":["entailment","entailment","entailment","entailment","neutral"]},
+  {"id":"T07","category":"extra_condition","sql":"SELECT name FROM employees WHERE salary > 50000","text":"Вывести имена сотрудников с зарплатой больше 50000 и возрастом больше 30.","lang":"ru","expected":["entailment","entailment","entailment"]},
+  {"id":"T08","category":"english","sql":"SELECT name FROM employees WHERE age >= 30","text":"Return the names of employees aged at least 30.","lang":"en","expected":["entailment","entailment","entailment"]}
+]

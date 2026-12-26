@@ -1,0 +1,140 @@
+[
+  {
+    "id": "CUSTOM",
+    "focus": null,
+    "sql": "SELECT name, age FROM employees",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:35.245850+00:00",
+    "text": "Выбрать name, age из таблицы employees.",
+    "generation_call_ms": 257.251,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9982829093933105,
+        "probabilities": {
+          "entailment": 0.9982829093933105,
+          "neutral": 0.0012282842071726918,
+          "contradiction": 0.0004888820112682879
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.9986121654510498,
+        "probabilities": {
+          "entailment": 0.9986121654510498,
+          "neutral": 0.0008714111754670739,
+          "contradiction": 0.0005164374015294015
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988194108009338,
+        "probabilities": {
+          "entailment": 0.9988194108009338,
+          "neutral": 0.0010390996467322111,
+          "contradiction": 0.00014149844355415553
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 273.01
+  },
+  {
+    "id": "CUSTOM",
+    "focus": null,
+    "sql": "SELECT name, age FROM employees",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:35.783851+00:00",
+    "text": "Выбираются имена и возраст сотрудников из таблицы.",
+    "generation_call_ms": 770.509,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9976257681846619,
+        "probabilities": {
+          "entailment": 0.9976257681846619,
+          "neutral": 0.0012497102143242955,
+          "contradiction": 0.0011245718924328685
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.998625636100769,
+        "probabilities": {
+          "entailment": 0.998625636100769,
+          "neutral": 0.0010587027063593268,
+          "contradiction": 0.0003157567698508501
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990252256393433,
+        "probabilities": {
+          "entailment": 0.9990252256393433,
+          "neutral": 0.0008080517291091383,
+          "contradiction": 0.00016673038771841675
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 139.119
+  }
+]

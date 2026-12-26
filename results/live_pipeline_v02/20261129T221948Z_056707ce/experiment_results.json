@@ -1,0 +1,4184 @@
+[
+  {
+    "id": "LIVE01",
+    "focus": "SELECT",
+    "sql": "SELECT name, age FROM employees",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:48.378852+00:00",
+    "text": "Выбрать name, age из таблицы employees.",
+    "generation_call_ms": 235.774,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9982829093933105,
+        "probabilities": {
+          "entailment": 0.9982829093933105,
+          "neutral": 0.0012282842071726918,
+          "contradiction": 0.0004888820112682879
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.9986121654510498,
+        "probabilities": {
+          "entailment": 0.9986121654510498,
+          "neutral": 0.0008714111754670739,
+          "contradiction": 0.0005164374015294015
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988194108009338,
+        "probabilities": {
+          "entailment": 0.9988194108009338,
+          "neutral": 0.0010390996467322111,
+          "contradiction": 0.00014149844355415553
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 188.677
+  },
+  {
+    "id": "LIVE01",
+    "focus": "SELECT",
+    "sql": "SELECT name, age FROM employees",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:48.808352+00:00",
+    "text": "Выбор имени и возраста сотрудников из таблицы.",
+    "generation_call_ms": 1093.448,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9983726143836975,
+        "probabilities": {
+          "entailment": 0.9983726143836975,
+          "neutral": 0.0011279672617092729,
+          "contradiction": 0.0004995353519916534
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.998810887336731,
+        "probabilities": {
+          "entailment": 0.998810887336731,
+          "neutral": 0.0008496824302710593,
+          "contradiction": 0.0003394873347133398
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.998965859413147,
+        "probabilities": {
+          "entailment": 0.998965859413147,
+          "neutral": 0.0008684952626936138,
+          "contradiction": 0.00016563647659495473
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 151.867
+  },
+  {
+    "id": "LIVE02",
+    "focus": "SELECT",
+    "sql": "SELECT city, status FROM clients",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:50.057354+00:00",
+    "text": "Выбрать city, status из таблицы clients.",
+    "generation_call_ms": 262.639,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9972929358482361,
+        "probabilities": {
+          "entailment": 0.9972929358482361,
+          "neutral": 0.0015320944366976619,
+          "contradiction": 0.0011749776313081384
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9963088631629944,
+        "probabilities": {
+          "entailment": 0.9963088631629944,
+          "neutral": 0.002104966901242733,
+          "contradiction": 0.0015861582942306995
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9985260963439941,
+        "probabilities": {
+          "entailment": 0.9985260963439941,
+          "neutral": 0.0013127110432833433,
+          "contradiction": 0.00016116244660224766
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 140.107
+  },
+  {
+    "id": "LIVE02",
+    "focus": "SELECT",
+    "sql": "SELECT city, status FROM clients",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:50.465353+00:00",
+    "text": "Выбираются города и статусы клиентов из таблицы клиентов.",
+    "generation_call_ms": 820.906,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9853301048278809,
+        "probabilities": {
+          "entailment": 0.9853301048278809,
+          "neutral": 0.005496345926076174,
+          "contradiction": 0.009173601865768433
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9928802847862244,
+        "probabilities": {
+          "entailment": 0.9928802847862244,
+          "neutral": 0.003445973852649331,
+          "contradiction": 0.0036737744230777025
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9988672733306885,
+        "probabilities": {
+          "entailment": 0.9988672733306885,
+          "neutral": 0.0008934049983508885,
+          "contradiction": 0.00023934947967063636
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 139.614
+  },
+  {
+    "id": "LIVE03",
+    "focus": "SOURCE",
+    "sql": "SELECT * FROM departments",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:51.429854+00:00",
+    "text": "Выбрать все столбцы из таблицы departments.",
+    "generation_call_ms": 245.202,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 2,
+      "entailment": 2,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "*"
+        },
+        "hypothesis": "Выбираются все столбцы.",
+        "label": "entailment",
+        "confidence": 0.998406708240509,
+        "probabilities": {
+          "entailment": 0.998406708240509,
+          "neutral": 0.0013307352783158422,
+          "contradiction": 0.00026253185933455825
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "departments"
+        },
+        "hypothesis": "Запрос выбирает данные о отделах.",
+        "label": "entailment",
+        "confidence": 0.9986377358436584,
+        "probabilities": {
+          "entailment": 0.9986377358436584,
+          "neutral": 0.001242602476850152,
+          "contradiction": 0.00011967182217631489
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 113.458
+  },
+  {
+    "id": "LIVE03",
+    "focus": "SOURCE",
+    "sql": "SELECT * FROM departments",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:51.793853+00:00",
+    "text": "Выбор всех столбцов из таблицыdepartments.",
+    "generation_call_ms": 818.752,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 2,
+      "entailment": 2,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "*"
+        },
+        "hypothesis": "Выбираются все столбцы.",
+        "label": "entailment",
+        "confidence": 0.9987414479255676,
+        "probabilities": {
+          "entailment": 0.9987414479255676,
+          "neutral": 0.001088760676793754,
+          "contradiction": 0.00016974522441159934
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "departments"
+        },
+        "hypothesis": "Запрос выбирает данные о отделах.",
+        "label": "entailment",
+        "confidence": 0.9985302686691284,
+        "probabilities": {
+          "entailment": 0.9985302686691284,
+          "neutral": 0.0013401672476902604,
+          "contradiction": 0.00012946930655743927
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 116.609
+  },
+  {
+    "id": "LIVE04",
+    "focus": "SOURCE",
+    "sql": "SELECT * FROM orders",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:52.735353+00:00",
+    "text": "Выбрать все столбцы из таблицы orders.",
+    "generation_call_ms": 227.79,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 2,
+      "entailment": 2,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "*"
+        },
+        "hypothesis": "Выбираются все столбцы.",
+        "label": "entailment",
+        "confidence": 0.9984209537506104,
+        "probabilities": {
+          "entailment": 0.9984209537506104,
+          "neutral": 0.001311696832999587,
+          "contradiction": 0.00026727691874839365
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "orders"
+        },
+        "hypothesis": "Запрос выбирает данные о заказах.",
+        "label": "entailment",
+        "confidence": 0.998836100101471,
+        "probabilities": {
+          "entailment": 0.998836100101471,
+          "neutral": 0.000994542962871492,
+          "contradiction": 0.0001693454250926152
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 112.23
+  },
+  {
+    "id": "LIVE04",
+    "focus": "SOURCE",
+    "sql": "SELECT * FROM orders",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:53.081352+00:00",
+    "text": "Выбор всех столбцов из таблицы заказов.",
+    "generation_call_ms": 724.12,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 2,
+      "entailment": 2,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "*"
+        },
+        "hypothesis": "Выбираются все столбцы.",
+        "label": "entailment",
+        "confidence": 0.9987597465515137,
+        "probabilities": {
+          "entailment": 0.9987597465515137,
+          "neutral": 0.001060935202986002,
+          "contradiction": 0.00017924740677699447
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "orders"
+        },
+        "hypothesis": "Запрос выбирает данные о заказах.",
+        "label": "entailment",
+        "confidence": 0.9987316727638245,
+        "probabilities": {
+          "entailment": 0.9987316727638245,
+          "neutral": 0.001080046407878399,
+          "contradiction": 0.00018825884035322815
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 117.759
+  },
+  {
+    "id": "LIVE05",
+    "focus": "FILTER",
+    "sql": "SELECT name FROM employees WHERE salary <= 73000",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:53.927351+00:00",
+    "text": "Выбрать name из таблицы employees, где salary меньше или равно 73000.",
+    "generation_call_ms": 241.449,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9984567165374756,
+        "probabilities": {
+          "entailment": 0.9984567165374756,
+          "neutral": 0.0012384421424940228,
+          "contradiction": 0.00030485333991236985
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9989436268806458,
+        "probabilities": {
+          "entailment": 0.9989436268806458,
+          "neutral": 0.0008861267706379294,
+          "contradiction": 0.00017034332267940044
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": "<=",
+          "value": "73000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата не больше 73000.",
+        "label": "entailment",
+        "confidence": 0.9987529516220093,
+        "probabilities": {
+          "entailment": 0.9987529516220093,
+          "neutral": 0.0009386670426465571,
+          "contradiction": 0.0003084068594034761
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 161.0
+  },
+  {
+    "id": "LIVE05",
+    "focus": "FILTER",
+    "sql": "SELECT name FROM employees WHERE salary <= 73000",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:54.335851+00:00",
+    "text": "Выбор имени сотрудников с зарплатой до 73000 рублей.",
+    "generation_call_ms": 838.617,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9986447691917419,
+        "probabilities": {
+          "entailment": 0.9986447691917419,
+          "neutral": 0.0011086274171248078,
+          "contradiction": 0.0002466453588567674
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9987120628356934,
+        "probabilities": {
+          "entailment": 0.9987120628356934,
+          "neutral": 0.0011359009658917785,
+          "contradiction": 0.00015204536612145603
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": "<=",
+          "value": "73000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата не больше 73000.",
+        "label": "entailment",
+        "confidence": 0.9691190123558044,
+        "probabilities": {
+          "entailment": 0.9691190123558044,
+          "neutral": 0.03065779246389866,
+          "contradiction": 0.0002231622493127361
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 160.512
+  },
+  {
+    "id": "LIVE06",
+    "focus": "FILTER",
+    "sql": "SELECT city FROM clients WHERE status != 'blocked'",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:55.341352+00:00",
+    "text": "Выбрать city из таблицы clients, где status не равно blocked.",
+    "generation_call_ms": 245.429,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9982427358627319,
+        "probabilities": {
+          "entailment": 0.9982427358627319,
+          "neutral": 0.0011823398526757956,
+          "contradiction": 0.0005749214324168861
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9987842440605164,
+        "probabilities": {
+          "entailment": 0.9987842440605164,
+          "neutral": 0.0009719442459754646,
+          "contradiction": 0.00024382752599194646
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "status",
+          "operator": "!=",
+          "value": "blocked",
+          "value_type": "string"
+        },
+        "hypothesis": "Запрос содержит условие: статус не равно 'blocked'.",
+        "label": "entailment",
+        "confidence": 0.9981372356414795,
+        "probabilities": {
+          "entailment": 0.9981372356414795,
+          "neutral": 0.0016914763255044818,
+          "contradiction": 0.00017127887986134738
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 152.757
+  },
+  {
+    "id": "LIVE06",
+    "focus": "FILTER",
+    "sql": "SELECT city FROM clients WHERE status != 'blocked'",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:55.745353+00:00",
+    "text": "Выбираются города клиентов, у которых статус не равен \"заблокирован\".",
+    "generation_call_ms": 895.21,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9980499744415283,
+        "probabilities": {
+          "entailment": 0.9980499744415283,
+          "neutral": 0.0013759093126282096,
+          "contradiction": 0.000574059842620045
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9985692501068115,
+        "probabilities": {
+          "entailment": 0.9985692501068115,
+          "neutral": 0.0012202051002532244,
+          "contradiction": 0.00021054179524071515
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "status",
+          "operator": "!=",
+          "value": "blocked",
+          "value_type": "string"
+        },
+        "hypothesis": "Запрос содержит условие: статус не равно 'blocked'.",
+        "label": "entailment",
+        "confidence": 0.9981788396835327,
+        "probabilities": {
+          "entailment": 0.9981788396835327,
+          "neutral": 0.0017187707126140594,
+          "contradiction": 0.00010247531463392079
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 154.916
+  },
+  {
+    "id": "LIVE07",
+    "focus": "LOGIC",
+    "sql": "SELECT name FROM employees WHERE age >= 26 AND salary < 78000",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:56.802852+00:00",
+    "text": "Выбрать name из таблицы employees, где age больше или равно 26 и salary меньше 78000.",
+    "generation_call_ms": 242.712,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9986603260040283,
+        "probabilities": {
+          "entailment": 0.9986603260040283,
+          "neutral": 0.0010251639178022742,
+          "contradiction": 0.00031448836671188474
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9989601373672485,
+        "probabilities": {
+          "entailment": 0.9989601373672485,
+          "neutral": 0.0008566493634134531,
+          "contradiction": 0.00018310696759726852
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "age",
+          "operator": ">=",
+          "value": "26",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: возраст не меньше 26.",
+        "label": "entailment",
+        "confidence": 0.9870429039001465,
+        "probabilities": {
+          "entailment": 0.9870429039001465,
+          "neutral": 0.002253354527056217,
+          "contradiction": 0.010703708976507187
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": "<",
+          "value": "78000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата меньше 78000.",
+        "label": "entailment",
+        "confidence": 0.9985389709472656,
+        "probabilities": {
+          "entailment": 0.9985389709472656,
+          "neutral": 0.0011271056719124317,
+          "contradiction": 0.00033392792101949453
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LOGIC",
+          "operator": "AND",
+          "operands": [
+            "F3",
+            "F4"
+          ]
+        },
+        "hypothesis": "Запрос содержит условие: (возраст не меньше 26 и зарплата меньше 78000).",
+        "label": "entailment",
+        "confidence": 0.9983281493186951,
+        "probabilities": {
+          "entailment": 0.9983281493186951,
+          "neutral": 0.0010521627264097333,
+          "contradiction": 0.0006197101902216673
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 259.128
+  },
+  {
+    "id": "LIVE07",
+    "focus": "LOGIC",
+    "sql": "SELECT name FROM employees WHERE age >= 26 AND salary < 78000",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:57.311351+00:00",
+    "text": "Выбор имен сотрудников, возраст которых не менее 26 лет и зарплата которых меньше 78000 рублей.",
+    "generation_call_ms": 1063.523,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9990072846412659,
+        "probabilities": {
+          "entailment": 0.9990072846412659,
+          "neutral": 0.0007864292128942907,
+          "contradiction": 0.000206255994271487
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.998867392539978,
+        "probabilities": {
+          "entailment": 0.998867392539978,
+          "neutral": 0.0009830771014094353,
+          "contradiction": 0.0001495786855230108
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "age",
+          "operator": ">=",
+          "value": "26",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: возраст не меньше 26.",
+        "label": "entailment",
+        "confidence": 0.9988873600959778,
+        "probabilities": {
+          "entailment": 0.9988873600959778,
+          "neutral": 0.0009544333443045616,
+          "contradiction": 0.00015821408305782825
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "salary",
+          "operator": "<",
+          "value": "78000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: зарплата меньше 78000.",
+        "label": "entailment",
+        "confidence": 0.9985811710357666,
+        "probabilities": {
+          "entailment": 0.9985811710357666,
+          "neutral": 0.0012397238751873374,
+          "contradiction": 0.0001791927934391424
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LOGIC",
+          "operator": "AND",
+          "operands": [
+            "F3",
+            "F4"
+          ]
+        },
+        "hypothesis": "Запрос содержит условие: (возраст не меньше 26 и зарплата меньше 78000).",
+        "label": "entailment",
+        "confidence": 0.9987322688102722,
+        "probabilities": {
+          "entailment": 0.9987322688102722,
+          "neutral": 0.0011219644220545888,
+          "contradiction": 0.0001457110047340393
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 265.636
+  },
+  {
+    "id": "LIVE08",
+    "focus": "LOGIC",
+    "sql": "SELECT name FROM clients WHERE city = 'Riga' OR city = 'Tallinn'",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:58.651353+00:00",
+    "text": "Выбрать name из таблицы clients, где city равно Riga или city равно Tallinn.",
+    "generation_call_ms": 232.684,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9981293082237244,
+        "probabilities": {
+          "entailment": 0.9981293082237244,
+          "neutral": 0.0014562339056283236,
+          "contradiction": 0.0004144552513025701
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9988840222358704,
+        "probabilities": {
+          "entailment": 0.9988840222358704,
+          "neutral": 0.0008988356566987932,
+          "contradiction": 0.00021718275093007833
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "city",
+          "operator": "=",
+          "value": "Riga",
+          "value_type": "string"
+        },
+        "hypothesis": "Запрос содержит условие: город равно 'Riga'.",
+        "label": "entailment",
+        "confidence": 0.9984346032142639,
+        "probabilities": {
+          "entailment": 0.9984346032142639,
+          "neutral": 0.0012256839545443654,
+          "contradiction": 0.0003396513347979635
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "city",
+          "operator": "=",
+          "value": "Tallinn",
+          "value_type": "string"
+        },
+        "hypothesis": "Запрос содержит условие: город равно 'Tallinn'.",
+        "label": "entailment",
+        "confidence": 0.9985711574554443,
+        "probabilities": {
+          "entailment": 0.9985711574554443,
+          "neutral": 0.0011145571479573846,
+          "contradiction": 0.0003142093773931265
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LOGIC",
+          "operator": "OR",
+          "operands": [
+            "F3",
+            "F4"
+          ]
+        },
+        "hypothesis": "Запрос содержит условие: (город равно 'Riga' или город равно 'Tallinn').",
+        "label": "entailment",
+        "confidence": 0.9982938170433044,
+        "probabilities": {
+          "entailment": 0.9982938170433044,
+          "neutral": 0.0015451210783794522,
+          "contradiction": 0.00016102234076242894
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 226.577
+  },
+  {
+    "id": "LIVE08",
+    "focus": "LOGIC",
+    "sql": "SELECT name FROM clients WHERE city = 'Riga' OR city = 'Tallinn'",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:19:59.120852+00:00",
+    "text": "Выбираются имена клиентов из города Рига или Таллинн.",
+    "generation_call_ms": 855.912,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 3,
+      "neutral": 2,
+      "contradiction": 0,
+      "coverage": 0.6,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.4
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9988603591918945,
+        "probabilities": {
+          "entailment": 0.9988603591918945,
+          "neutral": 0.0009072389220818877,
+          "contradiction": 0.000232398379012011
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9990382194519043,
+        "probabilities": {
+          "entailment": 0.9990382194519043,
+          "neutral": 0.0008031000033952296,
+          "contradiction": 0.00015879231796134263
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "city",
+          "operator": "=",
+          "value": "Riga",
+          "value_type": "string"
+        },
+        "hypothesis": "Запрос содержит условие: город равно 'Riga'.",
+        "label": "neutral",
+        "confidence": 0.9729090929031372,
+        "probabilities": {
+          "entailment": 0.02681768871843815,
+          "neutral": 0.9729090929031372,
+          "contradiction": 0.00027324940310791135
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "FILTER",
+          "column": "city",
+          "operator": "=",
+          "value": "Tallinn",
+          "value_type": "string"
+        },
+        "hypothesis": "Запрос содержит условие: город равно 'Tallinn'.",
+        "label": "neutral",
+        "confidence": 0.9900317192077637,
+        "probabilities": {
+          "entailment": 0.009751767851412296,
+          "neutral": 0.9900317192077637,
+          "contradiction": 0.00021661471691913903
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LOGIC",
+          "operator": "OR",
+          "operands": [
+            "F3",
+            "F4"
+          ]
+        },
+        "hypothesis": "Запрос содержит условие: (город равно 'Riga' или город равно 'Tallinn').",
+        "label": "entailment",
+        "confidence": 0.9954701662063599,
+        "probabilities": {
+          "entailment": 0.9954701662063599,
+          "neutral": 0.004433494061231613,
+          "contradiction": 9.63742786552757e-05
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 241.446
+  },
+  {
+    "id": "LIVE09",
+    "focus": "DISTINCT",
+    "sql": "SELECT DISTINCT department, age FROM employees",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:00.226353+00:00",
+    "text": "Выбрать уникальные значения department, age из таблицы employees.",
+    "generation_call_ms": 241.481,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.9982335567474365,
+        "probabilities": {
+          "entailment": 0.9982335567474365,
+          "neutral": 0.0008969290647655725,
+          "contradiction": 0.0008695005672052503
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.9988428354263306,
+        "probabilities": {
+          "entailment": 0.9988428354263306,
+          "neutral": 0.0007572704344056547,
+          "contradiction": 0.0003998260071966797
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988865256309509,
+        "probabilities": {
+          "entailment": 0.9988865256309509,
+          "neutral": 0.0009280366939492524,
+          "contradiction": 0.00018542652833275497
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "DISTINCT"
+        },
+        "hypothesis": "Из результата исключаются повторяющиеся строки.",
+        "label": "entailment",
+        "confidence": 0.5174544453620911,
+        "probabilities": {
+          "entailment": 0.5174544453620911,
+          "neutral": 0.43504980206489563,
+          "contradiction": 0.04749572277069092
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 167.887
+  },
+  {
+    "id": "LIVE09",
+    "focus": "DISTINCT",
+    "sql": "SELECT DISTINCT department, age FROM employees",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:00.643853+00:00",
+    "text": "Различные возрасты сотрудников по отделам.",
+    "generation_call_ms": 713.711,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.75,
+      "contradiction_rate": 0.25,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.708694577217102,
+        "probabilities": {
+          "entailment": 0.708694577217102,
+          "neutral": 0.0762951523065567,
+          "contradiction": 0.21501027047634125
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.9975428581237793,
+        "probabilities": {
+          "entailment": 0.9975428581237793,
+          "neutral": 0.0022656922228634357,
+          "contradiction": 0.00019142674864269793
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9782379865646362,
+        "probabilities": {
+          "entailment": 0.9782379865646362,
+          "neutral": 0.02085692808032036,
+          "contradiction": 0.0009050116641446948
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "DISTINCT"
+        },
+        "hypothesis": "Из результата исключаются повторяющиеся строки.",
+        "label": "contradiction",
+        "confidence": 0.7390514016151428,
+        "probabilities": {
+          "entailment": 0.02152918465435505,
+          "neutral": 0.23941944539546967,
+          "contradiction": 0.7390514016151428
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 179.731
+  },
+  {
+    "id": "LIVE10",
+    "focus": "DISTINCT",
+    "sql": "SELECT DISTINCT city, status FROM clients",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:01.547852+00:00",
+    "text": "Выбрать уникальные значения city, status из таблицы clients.",
+    "generation_call_ms": 249.764,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.75,
+      "contradiction_rate": 0.25,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9981118440628052,
+        "probabilities": {
+          "entailment": 0.9981118440628052,
+          "neutral": 0.0011967807076871395,
+          "contradiction": 0.0006914219120517373
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9976947903633118,
+        "probabilities": {
+          "entailment": 0.9976947903633118,
+          "neutral": 0.0013925778912380338,
+          "contradiction": 0.0009125553187914193
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9987809062004089,
+        "probabilities": {
+          "entailment": 0.9987809062004089,
+          "neutral": 0.0010257443645969033,
+          "contradiction": 0.00019330358190927655
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "DISTINCT"
+        },
+        "hypothesis": "Из результата исключаются повторяющиеся строки.",
+        "label": "contradiction",
+        "confidence": 0.4524550139904022,
+        "probabilities": {
+          "entailment": 0.4098946750164032,
+          "neutral": 0.13765040040016174,
+          "contradiction": 0.4524550139904022
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 161.884
+  },
+  {
+    "id": "LIVE10",
+    "focus": "DISTINCT",
+    "sql": "SELECT DISTINCT city, status FROM clients",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:01.968851+00:00",
+    "text": "Выбираются уникальные названия городов и статусы клиентов из таблицы.",
+    "generation_call_ms": 959.664,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9951194524765015,
+        "probabilities": {
+          "entailment": 0.9951194524765015,
+          "neutral": 0.0017930358881130815,
+          "contradiction": 0.003087458200752735
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9952404499053955,
+        "probabilities": {
+          "entailment": 0.9952404499053955,
+          "neutral": 0.0024318299256265163,
+          "contradiction": 0.0023277990985661745
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9989703893661499,
+        "probabilities": {
+          "entailment": 0.9989703893661499,
+          "neutral": 0.0007904921076260507,
+          "contradiction": 0.00023915352358017117
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "DISTINCT"
+        },
+        "hypothesis": "Из результата исключаются повторяющиеся строки.",
+        "label": "entailment",
+        "confidence": 0.9728589653968811,
+        "probabilities": {
+          "entailment": 0.9728589653968811,
+          "neutral": 0.00723724439740181,
+          "contradiction": 0.019903790205717087
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 177.916
+  },
+  {
+    "id": "LIVE11",
+    "focus": "AGGREGATE",
+    "sql": "SELECT SUM(amount), MAX(amount) FROM orders",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:03.113353+00:00",
+    "text": "Выбрать SUM(amount), MAX(amount) из таблицы orders.",
+    "generation_call_ms": 232.686,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "AGGREGATE",
+          "function": "SUM",
+          "column": "amount"
+        },
+        "hypothesis": "Вычисляется сумма «сумма».",
+        "label": "entailment",
+        "confidence": 0.9797015190124512,
+        "probabilities": {
+          "entailment": 0.9797015190124512,
+          "neutral": 0.0036076968535780907,
+          "contradiction": 0.016690701246261597
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "MAX",
+          "column": "amount"
+        },
+        "hypothesis": "Вычисляется максимальное значение «сумма».",
+        "label": "entailment",
+        "confidence": 0.996393620967865,
+        "probabilities": {
+          "entailment": 0.996393620967865,
+          "neutral": 0.0028880517929792404,
+          "contradiction": 0.0007183847483247519
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "orders"
+        },
+        "hypothesis": "Запрос выбирает данные о заказах.",
+        "label": "entailment",
+        "confidence": 0.9987649917602539,
+        "probabilities": {
+          "entailment": 0.9987649917602539,
+          "neutral": 0.0009852845687419176,
+          "contradiction": 0.00024980425951071084
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 140.295
+  },
+  {
+    "id": "LIVE11",
+    "focus": "AGGREGATE",
+    "sql": "SELECT SUM(amount), MAX(amount) FROM orders",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:03.492851+00:00",
+    "text": "Сумма всех заказов и максимальная сумма заказа из таблицы заказов.",
+    "generation_call_ms": 856.179,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "AGGREGATE",
+          "function": "SUM",
+          "column": "amount"
+        },
+        "hypothesis": "Вычисляется сумма «сумма».",
+        "label": "entailment",
+        "confidence": 0.996396005153656,
+        "probabilities": {
+          "entailment": 0.996396005153656,
+          "neutral": 0.0015547653893008828,
+          "contradiction": 0.002049284288659692
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "MAX",
+          "column": "amount"
+        },
+        "hypothesis": "Вычисляется максимальное значение «сумма».",
+        "label": "entailment",
+        "confidence": 0.9985463619232178,
+        "probabilities": {
+          "entailment": 0.9985463619232178,
+          "neutral": 0.0012437464902177453,
+          "contradiction": 0.00021002418361604214
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "orders"
+        },
+        "hypothesis": "Запрос выбирает данные о заказах.",
+        "label": "entailment",
+        "confidence": 0.9982579350471497,
+        "probabilities": {
+          "entailment": 0.9982579350471497,
+          "neutral": 0.0012537919683381915,
+          "contradiction": 0.00048827973660081625
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 154.683
+  },
+  {
+    "id": "LIVE12",
+    "focus": "AGGREGATE",
+    "sql": "SELECT MIN(age), AVG(age) FROM employees",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:04.512853+00:00",
+    "text": "Выбрать MIN(age), AVG(age) из таблицы employees.",
+    "generation_call_ms": 235.773,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "AGGREGATE",
+          "function": "MIN",
+          "column": "age"
+        },
+        "hypothesis": "Вычисляется минимальное значение «возраст».",
+        "label": "entailment",
+        "confidence": 0.962209165096283,
+        "probabilities": {
+          "entailment": 0.962209165096283,
+          "neutral": 0.004850492347031832,
+          "contradiction": 0.032940369099378586
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "AVG",
+          "column": "age"
+        },
+        "hypothesis": "Вычисляется среднее значение «возраст».",
+        "label": "entailment",
+        "confidence": 0.9989277720451355,
+        "probabilities": {
+          "entailment": 0.9989277720451355,
+          "neutral": 0.0007268666522577405,
+          "contradiction": 0.000345394219039008
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988493919372559,
+        "probabilities": {
+          "entailment": 0.9988493919372559,
+          "neutral": 0.0009696023189462721,
+          "contradiction": 0.000181017501745373
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 136.133
+  },
+  {
+    "id": "LIVE12",
+    "focus": "AGGREGATE",
+    "sql": "SELECT MIN(age), AVG(age) FROM employees",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:04.894351+00:00",
+    "text": "Выбираются минимальный возраст и средний возраст сотрудников из таблицы employees.",
+    "generation_call_ms": 831.057,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 3,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "AGGREGATE",
+          "function": "MIN",
+          "column": "age"
+        },
+        "hypothesis": "Вычисляется минимальное значение «возраст».",
+        "label": "entailment",
+        "confidence": 0.9974545836448669,
+        "probabilities": {
+          "entailment": 0.9974545836448669,
+          "neutral": 0.0010930021526291966,
+          "contradiction": 0.001452490221709013
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "AVG",
+          "column": "age"
+        },
+        "hypothesis": "Вычисляется среднее значение «возраст».",
+        "label": "entailment",
+        "confidence": 0.9988123178482056,
+        "probabilities": {
+          "entailment": 0.9988123178482056,
+          "neutral": 0.0007947592530399561,
+          "contradiction": 0.00039289891719818115
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990630745887756,
+        "probabilities": {
+          "entailment": 0.9990630745887756,
+          "neutral": 0.0007646932499483228,
+          "contradiction": 0.0001722323795547709
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 160.18
+  },
+  {
+    "id": "LIVE13",
+    "focus": "JOIN",
+    "sql": "SELECT e.salary, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.id",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:05.893851+00:00",
+    "text": "Выбрать salary, department_name из таблицы employees (как e), левое соединение с таблицей departments по условию e.department_id = d.id.",
+    "generation_call_ms": 249.968,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "employees.salary"
+        },
+        "hypothesis": "Выбирается столбец «сотрудники.зарплата».",
+        "label": "entailment",
+        "confidence": 0.9988651275634766,
+        "probabilities": {
+          "entailment": 0.9988651275634766,
+          "neutral": 0.0008571652579121292,
+          "contradiction": 0.0002776221081148833
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "departments.department_name"
+        },
+        "hypothesis": "Выбирается столбец «отделы.название отдела».",
+        "label": "entailment",
+        "confidence": 0.9919963479042053,
+        "probabilities": {
+          "entailment": 0.9919963479042053,
+          "neutral": 0.002438588999211788,
+          "contradiction": 0.00556510454043746
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988502264022827,
+        "probabilities": {
+          "entailment": 0.9988502264022827,
+          "neutral": 0.0009778067469596863,
+          "contradiction": 0.0001719503488857299
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "JOIN",
+          "table": "departments",
+          "left_table": "employees",
+          "join_type": "LEFT",
+          "left": "employees.department_id",
+          "right": "departments.id",
+          "operator": "="
+        },
+        "hypothesis": "Таблицы «сотрудники» и «отделы» объединяются: левое соединение (все строки левой таблицы), по равенству сотрудники.идентификатор отдела и отделы.идентификатор.",
+        "label": "entailment",
+        "confidence": 0.9962294697761536,
+        "probabilities": {
+          "entailment": 0.9962294697761536,
+          "neutral": 0.003374688792973757,
+          "contradiction": 0.00039587324135936797
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 403.032
+  },
+  {
+    "id": "LIVE13",
+    "focus": "JOIN",
+    "sql": "SELECT e.salary, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.id",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:06.558352+00:00",
+    "text": "Выбираются зарплаты сотрудников и названия ихdepartments.",
+    "generation_call_ms": 857.129,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "employees.salary"
+        },
+        "hypothesis": "Выбирается столбец «сотрудники.зарплата».",
+        "label": "entailment",
+        "confidence": 0.9973617196083069,
+        "probabilities": {
+          "entailment": 0.9973617196083069,
+          "neutral": 0.0019186505815014243,
+          "contradiction": 0.0007196771912276745
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "departments.department_name"
+        },
+        "hypothesis": "Выбирается столбец «отделы.название отдела».",
+        "label": "entailment",
+        "confidence": 0.9978035092353821,
+        "probabilities": {
+          "entailment": 0.9978035092353821,
+          "neutral": 0.001532148104161024,
+          "contradiction": 0.000664283987134695
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990191459655762,
+        "probabilities": {
+          "entailment": 0.9990191459655762,
+          "neutral": 0.0008343833615072072,
+          "contradiction": 0.0001464581728214398
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "JOIN",
+          "table": "departments",
+          "left_table": "employees",
+          "join_type": "LEFT",
+          "left": "employees.department_id",
+          "right": "departments.id",
+          "operator": "="
+        },
+        "hypothesis": "Таблицы «сотрудники» и «отделы» объединяются: левое соединение (все строки левой таблицы), по равенству сотрудники.идентификатор отдела и отделы.идентификатор.",
+        "label": "entailment",
+        "confidence": 0.44794511795043945,
+        "probabilities": {
+          "entailment": 0.44794511795043945,
+          "neutral": 0.3973076343536377,
+          "contradiction": 0.15474727749824524
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 264.76
+  },
+  {
+    "id": "LIVE14",
+    "focus": "JOIN",
+    "sql": "SELECT c.name, o.amount FROM clients c INNER JOIN orders o ON c.id = o.client_id",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:07.694351+00:00",
+    "text": "Выбрать name, amount из таблицы clients (как c), соединена с таблицей orders по условию c.id = o.client_id.",
+    "generation_call_ms": 326.601,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "clients.name"
+        },
+        "hypothesis": "Выбирается столбец «клиенты.имя».",
+        "label": "entailment",
+        "confidence": 0.9986675977706909,
+        "probabilities": {
+          "entailment": 0.9986675977706909,
+          "neutral": 0.0009135217987932265,
+          "contradiction": 0.00041890039574354887
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "orders.amount"
+        },
+        "hypothesis": "Выбирается столбец «заказы.сумма».",
+        "label": "entailment",
+        "confidence": 0.9963196516036987,
+        "probabilities": {
+          "entailment": 0.9963196516036987,
+          "neutral": 0.002065888373181224,
+          "contradiction": 0.0016143941320478916
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.998666524887085,
+        "probabilities": {
+          "entailment": 0.998666524887085,
+          "neutral": 0.0011543338187038898,
+          "contradiction": 0.00017913720512297004
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "JOIN",
+          "table": "orders",
+          "left_table": "clients",
+          "join_type": "INNER",
+          "left": "clients.id",
+          "right": "orders.client_id",
+          "operator": "="
+        },
+        "hypothesis": "Таблицы «клиенты» и «заказы» объединяются: внутреннее соединение (только совпадающие строки), по равенству клиенты.идентификатор и заказы.client_id.",
+        "label": "entailment",
+        "confidence": 0.9453025460243225,
+        "probabilities": {
+          "entailment": 0.9453025460243225,
+          "neutral": 0.05403146147727966,
+          "contradiction": 0.000665940809994936
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 396.856
+  },
+  {
+    "id": "LIVE14",
+    "focus": "JOIN",
+    "sql": "SELECT c.name, o.amount FROM clients c INNER JOIN orders o ON c.id = o.client_id",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:08.428352+00:00",
+    "text": "Выбираются имена клиентов и их суммы заказов из таблицы клиентов и заказов.",
+    "generation_call_ms": 973.955,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 1,
+      "contradiction": 0,
+      "coverage": 0.75,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.25
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "clients.name"
+        },
+        "hypothesis": "Выбирается столбец «клиенты.имя».",
+        "label": "entailment",
+        "confidence": 0.9973872303962708,
+        "probabilities": {
+          "entailment": 0.9973872303962708,
+          "neutral": 0.001703567337244749,
+          "contradiction": 0.0009092045947909355
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "orders.amount"
+        },
+        "hypothesis": "Выбирается столбец «заказы.сумма».",
+        "label": "entailment",
+        "confidence": 0.9961756467819214,
+        "probabilities": {
+          "entailment": 0.9961756467819214,
+          "neutral": 0.0032068511936813593,
+          "contradiction": 0.0006175404414534569
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9990611672401428,
+        "probabilities": {
+          "entailment": 0.9990611672401428,
+          "neutral": 0.0007377314614132047,
+          "contradiction": 0.0002011107571888715
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "JOIN",
+          "table": "orders",
+          "left_table": "clients",
+          "join_type": "INNER",
+          "left": "clients.id",
+          "right": "orders.client_id",
+          "operator": "="
+        },
+        "hypothesis": "Таблицы «клиенты» и «заказы» объединяются: внутреннее соединение (только совпадающие строки), по равенству клиенты.идентификатор и заказы.client_id.",
+        "label": "neutral",
+        "confidence": 0.9913477301597595,
+        "probabilities": {
+          "entailment": 0.004130583722144365,
+          "neutral": 0.9913477301597595,
+          "contradiction": 0.004521741531789303
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 298.292
+  },
+  {
+    "id": "LIVE15",
+    "focus": "GROUP_BY",
+    "sql": "SELECT status, COUNT(*) FROM clients GROUP BY status",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:09.712352+00:00",
+    "text": "Выбрать status, COUNT(*) из таблицы clients, сгруппировано по status.",
+    "generation_call_ms": 247.17,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.99856036901474,
+        "probabilities": {
+          "entailment": 0.99856036901474,
+          "neutral": 0.0011044815182685852,
+          "contradiction": 0.000335172371705994
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "COUNT",
+          "column": "*"
+        },
+        "hypothesis": "Вычисляется количество строк.",
+        "label": "entailment",
+        "confidence": 0.8052408695220947,
+        "probabilities": {
+          "entailment": 0.8052408695220947,
+          "neutral": 0.08227512240409851,
+          "contradiction": 0.11248408257961273
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.998448371887207,
+        "probabilities": {
+          "entailment": 0.998448371887207,
+          "neutral": 0.001387012773193419,
+          "contradiction": 0.0001645614975132048
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "status"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: статус.",
+        "label": "entailment",
+        "confidence": 0.9813975095748901,
+        "probabilities": {
+          "entailment": 0.9813975095748901,
+          "neutral": 0.018041247501969337,
+          "contradiction": 0.000561236054636538
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 168.088
+  },
+  {
+    "id": "LIVE15",
+    "focus": "GROUP_BY",
+    "sql": "SELECT status, COUNT(*) FROM clients GROUP BY status",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:10.138352+00:00",
+    "text": "Подсчитывается количество клиентов в каждой категории по статусу.",
+    "generation_call_ms": 793.336,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.75,
+      "contradiction_rate": 0.25,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9883757829666138,
+        "probabilities": {
+          "entailment": 0.9883757829666138,
+          "neutral": 0.011170968413352966,
+          "contradiction": 0.0004532380262389779
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "COUNT",
+          "column": "*"
+        },
+        "hypothesis": "Вычисляется количество строк.",
+        "label": "contradiction",
+        "confidence": 0.9774277806282043,
+        "probabilities": {
+          "entailment": 0.01808857172727585,
+          "neutral": 0.00448358291760087,
+          "contradiction": 0.9774277806282043
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9879688024520874,
+        "probabilities": {
+          "entailment": 0.9879688024520874,
+          "neutral": 0.0051185921765863895,
+          "contradiction": 0.006912555545568466
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "status"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: статус.",
+        "label": "entailment",
+        "confidence": 0.9709104299545288,
+        "probabilities": {
+          "entailment": 0.9709104299545288,
+          "neutral": 0.02871772274374962,
+          "contradiction": 0.00037189258728176355
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 160.197
+  },
+  {
+    "id": "LIVE16",
+    "focus": "GROUP_BY",
+    "sql": "SELECT department, status, COUNT(*) FROM employees GROUP BY department, status",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:11.103351+00:00",
+    "text": "Выбрать department, status, COUNT(*) из таблицы employees, сгруппировано по department, status.",
+    "generation_call_ms": 245.97,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.9915482401847839,
+        "probabilities": {
+          "entailment": 0.9915482401847839,
+          "neutral": 0.002168357837945223,
+          "contradiction": 0.0062833987176418304
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9970464110374451,
+        "probabilities": {
+          "entailment": 0.9970464110374451,
+          "neutral": 0.0017459692899137735,
+          "contradiction": 0.0012075887061655521
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "AGGREGATE",
+          "function": "COUNT",
+          "column": "*"
+        },
+        "hypothesis": "Вычисляется количество строк.",
+        "label": "entailment",
+        "confidence": 0.8558825850486755,
+        "probabilities": {
+          "entailment": 0.8558825850486755,
+          "neutral": 0.039900459349155426,
+          "contradiction": 0.10421691834926605
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988289475440979,
+        "probabilities": {
+          "entailment": 0.9988289475440979,
+          "neutral": 0.0009867468615993857,
+          "contradiction": 0.00018432414799463004
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "GROUP_BY",
+          "columns": [
+            "department",
+            "status"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: отдел, статус.",
+        "label": "entailment",
+        "confidence": 0.995100200176239,
+        "probabilities": {
+          "entailment": 0.995100200176239,
+          "neutral": 0.004241644404828548,
+          "contradiction": 0.000658120377920568
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 355.939
+  },
+  {
+    "id": "LIVE16",
+    "focus": "GROUP_BY",
+    "sql": "SELECT department, status, COUNT(*) FROM employees GROUP BY department, status",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:11.718852+00:00",
+    "text": "Подсчитывается количество сотрудников в каждом отделе по их статусу.",
+    "generation_call_ms": 836.93,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.8,
+      "contradiction_rate": 0.2,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.9738177061080933,
+        "probabilities": {
+          "entailment": 0.9738177061080933,
+          "neutral": 0.022564154118299484,
+          "contradiction": 0.0036181488540023565
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9969567060470581,
+        "probabilities": {
+          "entailment": 0.9969567060470581,
+          "neutral": 0.0028434053529053926,
+          "contradiction": 0.00019991635053884238
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "AGGREGATE",
+          "function": "COUNT",
+          "column": "*"
+        },
+        "hypothesis": "Вычисляется количество строк.",
+        "label": "contradiction",
+        "confidence": 0.9837301969528198,
+        "probabilities": {
+          "entailment": 0.012983331456780434,
+          "neutral": 0.0032864059321582317,
+          "contradiction": 0.9837301969528198
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9964267611503601,
+        "probabilities": {
+          "entailment": 0.9964267611503601,
+          "neutral": 0.001983259804546833,
+          "contradiction": 0.0015900121070444584
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "GROUP_BY",
+          "columns": [
+            "department",
+            "status"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: отдел, статус.",
+        "label": "entailment",
+        "confidence": 0.9981815814971924,
+        "probabilities": {
+          "entailment": 0.9981815814971924,
+          "neutral": 0.0016655153594911098,
+          "contradiction": 0.0001529363653389737
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 522.167
+  },
+  {
+    "id": "LIVE17",
+    "focus": "HAVING",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) >= 68000",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:13.093351+00:00",
+    "text": "Выбрать department, AVG(salary) из таблицы employees, сгруппировано по department, при условии AVG(salary) >= 68000.",
+    "generation_call_ms": 200.436,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.9974998831748962,
+        "probabilities": {
+          "entailment": 0.9974998831748962,
+          "neutral": 0.0014965394511818886,
+          "contradiction": 0.001003585639409721
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "AVG",
+          "column": "salary"
+        },
+        "hypothesis": "Вычисляется среднее значение «зарплата».",
+        "label": "entailment",
+        "confidence": 0.998304009437561,
+        "probabilities": {
+          "entailment": 0.998304009437561,
+          "neutral": 0.0012038496788591146,
+          "contradiction": 0.0004921538638882339
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9987682700157166,
+        "probabilities": {
+          "entailment": 0.9987682700157166,
+          "neutral": 0.0010402590269222856,
+          "contradiction": 0.00019141240045428276
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "department"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: отдел.",
+        "label": "entailment",
+        "confidence": 0.9860018491744995,
+        "probabilities": {
+          "entailment": 0.9860018491744995,
+          "neutral": 0.009613830596208572,
+          "contradiction": 0.004384257365018129
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "HAVING",
+          "function": "AVG",
+          "column": "salary",
+          "operator": ">=",
+          "value": "68000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие отбора групп: среднее значение «зарплата» не меньше 68000.",
+        "label": "entailment",
+        "confidence": 0.998607337474823,
+        "probabilities": {
+          "entailment": 0.998607337474823,
+          "neutral": 0.0009692055755294859,
+          "contradiction": 0.000423432735260576
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 901.872
+  },
+  {
+    "id": "LIVE17",
+    "focus": "HAVING",
+    "sql": "SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) >= 68000",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:14.207852+00:00",
+    "text": "Выбираются отделы и средняя зарплата сотрудников в каждом отделе, при условии что средняя зарплата не меньше 68000.",
+    "generation_call_ms": 1225.399,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.9987156391143799,
+        "probabilities": {
+          "entailment": 0.9987156391143799,
+          "neutral": 0.0009202209184877574,
+          "contradiction": 0.00036413685302250087
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "AVG",
+          "column": "salary"
+        },
+        "hypothesis": "Вычисляется среднее значение «зарплата».",
+        "label": "entailment",
+        "confidence": 0.998742401599884,
+        "probabilities": {
+          "entailment": 0.998742401599884,
+          "neutral": 0.0008842195966280997,
+          "contradiction": 0.0003733595658559352
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9989029169082642,
+        "probabilities": {
+          "entailment": 0.9989029169082642,
+          "neutral": 0.0009688251302577555,
+          "contradiction": 0.00012822642747778445
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "department"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: отдел.",
+        "label": "entailment",
+        "confidence": 0.9617462754249573,
+        "probabilities": {
+          "entailment": 0.9617462754249573,
+          "neutral": 0.03802076354622841,
+          "contradiction": 0.0002329851995455101
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "HAVING",
+          "function": "AVG",
+          "column": "salary",
+          "operator": ">=",
+          "value": "68000",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие отбора групп: среднее значение «зарплата» не меньше 68000.",
+        "label": "entailment",
+        "confidence": 0.9991029500961304,
+        "probabilities": {
+          "entailment": 0.9991029500961304,
+          "neutral": 0.0007339083240367472,
+          "contradiction": 0.00016313770902343094
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 909.819
+  },
+  {
+    "id": "LIVE18",
+    "focus": "HAVING",
+    "sql": "SELECT status, SUM(amount) FROM orders GROUP BY status HAVING SUM(amount) < 9500",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:16.359353+00:00",
+    "text": "Выбрать status, SUM(amount) из таблицы orders, сгруппировано по status, при условии SUM(amount) < 9500.",
+    "generation_call_ms": 215.698,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9981093406677246,
+        "probabilities": {
+          "entailment": 0.9981093406677246,
+          "neutral": 0.001450277166441083,
+          "contradiction": 0.0004403278580866754
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "SUM",
+          "column": "amount"
+        },
+        "hypothesis": "Вычисляется сумма «сумма».",
+        "label": "entailment",
+        "confidence": 0.9827492237091064,
+        "probabilities": {
+          "entailment": 0.9827492237091064,
+          "neutral": 0.003942437935620546,
+          "contradiction": 0.01330827921628952
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "orders"
+        },
+        "hypothesis": "Запрос выбирает данные о заказах.",
+        "label": "entailment",
+        "confidence": 0.9983420372009277,
+        "probabilities": {
+          "entailment": 0.9983420372009277,
+          "neutral": 0.0013287925394251943,
+          "contradiction": 0.0003292190085630864
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "status"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: статус.",
+        "label": "entailment",
+        "confidence": 0.9892812967300415,
+        "probabilities": {
+          "entailment": 0.9892812967300415,
+          "neutral": 0.010052934288978577,
+          "contradiction": 0.0006657135090790689
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "HAVING",
+          "function": "SUM",
+          "column": "amount",
+          "operator": "<",
+          "value": "9500",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие отбора групп: сумма «сумма» меньше 9500.",
+        "label": "entailment",
+        "confidence": 0.9988248944282532,
+        "probabilities": {
+          "entailment": 0.9988248944282532,
+          "neutral": 0.0009075290290638804,
+          "contradiction": 0.0002675146097317338
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 777.206
+  },
+  {
+    "id": "LIVE18",
+    "focus": "HAVING",
+    "sql": "SELECT status, SUM(amount) FROM orders GROUP BY status HAVING SUM(amount) < 9500",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:17.364852+00:00",
+    "text": "Выборка статусов заказов и их общей суммы, группированных по статусам, при условии что общая сумма меньше 9500.",
+    "generation_call_ms": 1296.192,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "status"
+        },
+        "hypothesis": "Выбирается столбец «статус».",
+        "label": "entailment",
+        "confidence": 0.9986118078231812,
+        "probabilities": {
+          "entailment": 0.9986118078231812,
+          "neutral": 0.001003931392915547,
+          "contradiction": 0.00038428546395152807
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "SUM",
+          "column": "amount"
+        },
+        "hypothesis": "Вычисляется сумма «сумма».",
+        "label": "entailment",
+        "confidence": 0.9388388991355896,
+        "probabilities": {
+          "entailment": 0.9388388991355896,
+          "neutral": 0.004195524845272303,
+          "contradiction": 0.05696564540266991
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "orders"
+        },
+        "hypothesis": "Запрос выбирает данные о заказах.",
+        "label": "entailment",
+        "confidence": 0.9986189603805542,
+        "probabilities": {
+          "entailment": 0.9986189603805542,
+          "neutral": 0.0010568853467702866,
+          "contradiction": 0.00032414673478342593
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "status"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: статус.",
+        "label": "entailment",
+        "confidence": 0.990301787853241,
+        "probabilities": {
+          "entailment": 0.990301787853241,
+          "neutral": 0.009129910729825497,
+          "contradiction": 0.0005683524650521576
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "HAVING",
+          "function": "SUM",
+          "column": "amount",
+          "operator": "<",
+          "value": "9500",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие отбора групп: сумма «сумма» меньше 9500.",
+        "label": "entailment",
+        "confidence": 0.9989031553268433,
+        "probabilities": {
+          "entailment": 0.9989031553268433,
+          "neutral": 0.0008484701975248754,
+          "contradiction": 0.0002484253782313317
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 778.606
+  },
+  {
+    "id": "LIVE19",
+    "focus": "ORDER_BY",
+    "sql": "SELECT name, age FROM employees ORDER BY age ASC, name DESC",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:19.456354+00:00",
+    "text": "Выбрать name, age из таблицы employees, упорядочено по age по возрастанию и name по убыванию.",
+    "generation_call_ms": 244.499,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 3,
+      "neutral": 2,
+      "contradiction": 0,
+      "coverage": 0.6,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.4
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9987014532089233,
+        "probabilities": {
+          "entailment": 0.9987014532089233,
+          "neutral": 0.0009152684942819178,
+          "contradiction": 0.00038319002487696707
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.99846351146698,
+        "probabilities": {
+          "entailment": 0.99846351146698,
+          "neutral": 0.000873969926033169,
+          "contradiction": 0.0006625563837587833
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.998842179775238,
+        "probabilities": {
+          "entailment": 0.998842179775238,
+          "neutral": 0.0009928953368216753,
+          "contradiction": 0.0001649663463467732
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "ORDER_BY",
+          "column": "age",
+          "position": 1,
+          "direction": "ASC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «возраст» по возрастанию (ключ сортировки №1).",
+        "label": "neutral",
+        "confidence": 0.9981118440628052,
+        "probabilities": {
+          "entailment": 0.0009658253402449191,
+          "neutral": 0.9981118440628052,
+          "contradiction": 0.0009223755914717913
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "ORDER_BY",
+          "column": "name",
+          "position": 2,
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «имя» по убыванию (ключ сортировки №2).",
+        "label": "neutral",
+        "confidence": 0.9967569708824158,
+        "probabilities": {
+          "entailment": 0.0018777626100927591,
+          "neutral": 0.9967569708824158,
+          "contradiction": 0.0013652431080117822
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 715.638
+  },
+  {
+    "id": "LIVE19",
+    "focus": "ORDER_BY",
+    "sql": "SELECT name, age FROM employees ORDER BY age ASC, name DESC",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:20.430858+00:00",
+    "text": "Выбираются и сортируются по возрастанию возраста и убыванию имени сотрудники по их именам и возрасту.",
+    "generation_call_ms": 1084.626,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 3,
+      "neutral": 2,
+      "contradiction": 0,
+      "coverage": 0.6,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.4
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9983585476875305,
+        "probabilities": {
+          "entailment": 0.9983585476875305,
+          "neutral": 0.0011454627383500338,
+          "contradiction": 0.0004959669895470142
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "age"
+        },
+        "hypothesis": "Выбирается столбец «возраст».",
+        "label": "entailment",
+        "confidence": 0.9986579418182373,
+        "probabilities": {
+          "entailment": 0.9986579418182373,
+          "neutral": 0.001089365454390645,
+          "contradiction": 0.00025264295982196927
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9987982511520386,
+        "probabilities": {
+          "entailment": 0.9987982511520386,
+          "neutral": 0.0010216598166152835,
+          "contradiction": 0.00018002695287577808
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "ORDER_BY",
+          "column": "age",
+          "position": 1,
+          "direction": "ASC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «возраст» по возрастанию (ключ сортировки №1).",
+        "label": "neutral",
+        "confidence": 0.9971318244934082,
+        "probabilities": {
+          "entailment": 0.0020199506543576717,
+          "neutral": 0.9971318244934082,
+          "contradiction": 0.000848212861455977
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "ORDER_BY",
+          "column": "name",
+          "position": 2,
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «имя» по убыванию (ключ сортировки №2).",
+        "label": "neutral",
+        "confidence": 0.9958835244178772,
+        "probabilities": {
+          "entailment": 0.002333762589842081,
+          "neutral": 0.9958835244178772,
+          "contradiction": 0.0017827319679781795
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 719.681
+  },
+  {
+    "id": "LIVE20",
+    "focus": "ORDER_BY",
+    "sql": "SELECT city, COUNT(*) FROM clients GROUP BY city ORDER BY COUNT(*) DESC",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:22.248351+00:00",
+    "text": "Выбрать city, COUNT(*) из таблицы clients, сгруппировано по city, упорядочено по COUNT(*) по убыванию.",
+    "generation_call_ms": 231.453,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.8,
+      "contradiction_rate": 0.2,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9956651329994202,
+        "probabilities": {
+          "entailment": 0.9956651329994202,
+          "neutral": 0.0019086573738604784,
+          "contradiction": 0.002426224760711193
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "COUNT",
+          "column": "*"
+        },
+        "hypothesis": "Вычисляется количество строк.",
+        "label": "contradiction",
+        "confidence": 0.7906778454780579,
+        "probabilities": {
+          "entailment": 0.1858658790588379,
+          "neutral": 0.023456279188394547,
+          "contradiction": 0.7906778454780579
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9986900687217712,
+        "probabilities": {
+          "entailment": 0.9986900687217712,
+          "neutral": 0.001123582012951374,
+          "contradiction": 0.00018634866864886135
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "city"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: город.",
+        "label": "entailment",
+        "confidence": 0.6689773797988892,
+        "probabilities": {
+          "entailment": 0.6689773797988892,
+          "neutral": 0.2624955177307129,
+          "contradiction": 0.06852708011865616
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "ORDER_BY",
+          "function": "COUNT",
+          "column": "*",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по количество строк по убыванию.",
+        "label": "entailment",
+        "confidence": 0.9938879609107971,
+        "probabilities": {
+          "entailment": 0.9938879609107971,
+          "neutral": 0.005465901456773281,
+          "contradiction": 0.000646217551548034
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 617.717
+  },
+  {
+    "id": "LIVE20",
+    "focus": "ORDER_BY",
+    "sql": "SELECT city, COUNT(*) FROM clients GROUP BY city ORDER BY COUNT(*) DESC",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:23.111352+00:00",
+    "text": "Выбираются города и количество клиентов в каждом городе, сгруппированные по городам и отсортированные по количеству клиентов в порядке убывания.",
+    "generation_call_ms": 1307.939,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.8,
+      "contradiction_rate": 0.2,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9987120628356934,
+        "probabilities": {
+          "entailment": 0.9987120628356934,
+          "neutral": 0.0010056871687993407,
+          "contradiction": 0.0002822860551532358
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "AGGREGATE",
+          "function": "COUNT",
+          "column": "*"
+        },
+        "hypothesis": "Вычисляется количество строк.",
+        "label": "contradiction",
+        "confidence": 0.995219886302948,
+        "probabilities": {
+          "entailment": 0.0026709679514169693,
+          "neutral": 0.00210912199690938,
+          "contradiction": 0.995219886302948
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9986804127693176,
+        "probabilities": {
+          "entailment": 0.9986804127693176,
+          "neutral": 0.0011249124072492123,
+          "contradiction": 0.00019470757979433984
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "GROUP_BY",
+          "columns": [
+            "city"
+          ]
+        },
+        "hypothesis": "Результаты группируются по следующим столбцам: город.",
+        "label": "entailment",
+        "confidence": 0.9356980919837952,
+        "probabilities": {
+          "entailment": 0.9356980919837952,
+          "neutral": 0.06137392297387123,
+          "contradiction": 0.002928046975284815
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "ORDER_BY",
+          "function": "COUNT",
+          "column": "*",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по количество строк по убыванию.",
+        "label": "entailment",
+        "confidence": 0.9710258841514587,
+        "probabilities": {
+          "entailment": 0.9710258841514587,
+          "neutral": 0.02197803556919098,
+          "contradiction": 0.006996091455221176
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 826.595
+  },
+  {
+    "id": "LIVE21",
+    "focus": "LIMIT",
+    "sql": "SELECT name FROM clients WHERE age > 31 ORDER BY name ASC LIMIT 7",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:25.259852+00:00",
+    "text": "Выбрать name из таблицы clients, где age больше 31, упорядочено по name по возрастанию.",
+    "generation_call_ms": 200.134,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.8,
+      "contradiction_rate": 0.2,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9982896447181702,
+        "probabilities": {
+          "entailment": 0.9982896447181702,
+          "neutral": 0.0012576987501233816,
+          "contradiction": 0.00045268499525263906
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.9988148212432861,
+        "probabilities": {
+          "entailment": 0.9988148212432861,
+          "neutral": 0.0010002478957176208,
+          "contradiction": 0.00018487521447241306
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "age",
+          "operator": ">",
+          "value": "31",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: возраст больше 31.",
+        "label": "entailment",
+        "confidence": 0.9983762502670288,
+        "probabilities": {
+          "entailment": 0.9983762502670288,
+          "neutral": 0.0014724539360031486,
+          "contradiction": 0.00015123109915293753
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "ORDER_BY",
+          "column": "name",
+          "direction": "ASC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «имя» по возрастанию.",
+        "label": "entailment",
+        "confidence": 0.9978450536727905,
+        "probabilities": {
+          "entailment": 0.9978450536727905,
+          "neutral": 0.0019263456342741847,
+          "contradiction": 0.00022864260245114565
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LIMIT",
+          "value": 7
+        },
+        "hypothesis": "Количество результатов ограничено 7.",
+        "label": "contradiction",
+        "confidence": 0.9041538238525391,
+        "probabilities": {
+          "entailment": 0.0005296801100485027,
+          "neutral": 0.09531651437282562,
+          "contradiction": 0.9041538238525391
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 660.284
+  },
+  {
+    "id": "LIVE21",
+    "focus": "LIMIT",
+    "sql": "SELECT name FROM clients WHERE age > 31 ORDER BY name ASC LIMIT 7",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:26.134358+00:00",
+    "text": "Выбираются имена клиентов старше 31 года, отсортированные по алфавиту в порядке возрастания, первые семь записей.",
+    "generation_call_ms": 1245.02,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 5,
+      "entailment": 5,
+      "neutral": 0,
+      "contradiction": 0,
+      "coverage": 1.0,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9987679123878479,
+        "probabilities": {
+          "entailment": 0.9987679123878479,
+          "neutral": 0.0010083504021167755,
+          "contradiction": 0.00022367613564711064
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.998975396156311,
+        "probabilities": {
+          "entailment": 0.998975396156311,
+          "neutral": 0.0008419226505793631,
+          "contradiction": 0.0001826717925723642
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "FILTER",
+          "column": "age",
+          "operator": ">",
+          "value": "31",
+          "value_type": "number"
+        },
+        "hypothesis": "Запрос содержит условие: возраст больше 31.",
+        "label": "entailment",
+        "confidence": 0.9864581227302551,
+        "probabilities": {
+          "entailment": 0.9864581227302551,
+          "neutral": 0.012972856871783733,
+          "contradiction": 0.0005690284306183457
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "ORDER_BY",
+          "column": "name",
+          "direction": "ASC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «имя» по возрастанию.",
+        "label": "entailment",
+        "confidence": 0.9984369874000549,
+        "probabilities": {
+          "entailment": 0.9984369874000549,
+          "neutral": 0.0012751126196235418,
+          "contradiction": 0.00028785751783289015
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LIMIT",
+          "value": 7
+        },
+        "hypothesis": "Количество результатов ограничено 7.",
+        "label": "entailment",
+        "confidence": 0.5623133778572083,
+        "probabilities": {
+          "entailment": 0.5623133778572083,
+          "neutral": 0.22211238741874695,
+          "contradiction": 0.2155742347240448
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 667.74
+  },
+  {
+    "id": "LIVE22",
+    "focus": "LIMIT",
+    "sql": "SELECT department FROM employees ORDER BY department DESC LIMIT 13",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:28.061852+00:00",
+    "text": "Выбрать department из таблицы employees, упорядочено по department по убыванию.",
+    "generation_call_ms": 202.974,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 1,
+      "contradiction": 0,
+      "coverage": 0.75,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.25
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.998404324054718,
+        "probabilities": {
+          "entailment": 0.998404324054718,
+          "neutral": 0.0009877021657302976,
+          "contradiction": 0.0006079899612814188
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988422989845276,
+        "probabilities": {
+          "entailment": 0.9988422989845276,
+          "neutral": 0.0009994696592912078,
+          "contradiction": 0.00015820845146663487
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "ORDER_BY",
+          "column": "department",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «отдел» по убыванию.",
+        "label": "entailment",
+        "confidence": 0.9979366064071655,
+        "probabilities": {
+          "entailment": 0.9979366064071655,
+          "neutral": 0.0017962951678782701,
+          "contradiction": 0.0002670580870471895
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "LIMIT",
+          "value": 13
+        },
+        "hypothesis": "Количество результатов ограничено 13.",
+        "label": "neutral",
+        "confidence": 0.9984577894210815,
+        "probabilities": {
+          "entailment": 0.00015564092609565705,
+          "neutral": 0.9984577894210815,
+          "contradiction": 0.0013865088112652302
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 464.857
+  },
+  {
+    "id": "LIVE22",
+    "focus": "LIMIT",
+    "sql": "SELECT department FROM employees ORDER BY department DESC LIMIT 13",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:28.744853+00:00",
+    "text": "Выбираются и сортируются отделы сотрудников по убыванию, затем выводятся первые 13.",
+    "generation_call_ms": 1032.223,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 1,
+      "contradiction": 0,
+      "coverage": 0.75,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.25
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "department"
+        },
+        "hypothesis": "Выбирается столбец «отдел».",
+        "label": "entailment",
+        "confidence": 0.9974212646484375,
+        "probabilities": {
+          "entailment": 0.9974212646484375,
+          "neutral": 0.0014464985579252243,
+          "contradiction": 0.001132354373112321
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9986403584480286,
+        "probabilities": {
+          "entailment": 0.9986403584480286,
+          "neutral": 0.0012368798488751054,
+          "contradiction": 0.00012274045730009675
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "ORDER_BY",
+          "column": "department",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «отдел» по убыванию.",
+        "label": "entailment",
+        "confidence": 0.9979764819145203,
+        "probabilities": {
+          "entailment": 0.9979764819145203,
+          "neutral": 0.0017290145624428988,
+          "contradiction": 0.00029452351736836135
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "LIMIT",
+          "value": 13
+        },
+        "hypothesis": "Количество результатов ограничено 13.",
+        "label": "neutral",
+        "confidence": 0.8878170847892761,
+        "probabilities": {
+          "entailment": 0.1090657189488411,
+          "neutral": 0.8878170847892761,
+          "contradiction": 0.003117235377430916
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 531.988
+  },
+  {
+    "id": "LIVE23",
+    "focus": "OFFSET",
+    "sql": "SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 6 OFFSET 4",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:30.324853+00:00",
+    "text": "Выбрать name, salary из таблицы employees, упорядочено по salary по убыванию.",
+    "generation_call_ms": 208.873,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 6,
+      "entailment": 4,
+      "neutral": 2,
+      "contradiction": 0,
+      "coverage": 0.6666666666666666,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.3333333333333333
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9987701773643494,
+        "probabilities": {
+          "entailment": 0.9987701773643494,
+          "neutral": 0.00097821990493685,
+          "contradiction": 0.00025152575108222663
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "salary"
+        },
+        "hypothesis": "Выбираются зарплаты.",
+        "label": "entailment",
+        "confidence": 0.9983276724815369,
+        "probabilities": {
+          "entailment": 0.9983276724815369,
+          "neutral": 0.0011709231184795499,
+          "contradiction": 0.0005014449125155807
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9988446235656738,
+        "probabilities": {
+          "entailment": 0.9988446235656738,
+          "neutral": 0.0010014947038143873,
+          "contradiction": 0.00015379379328805953
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "ORDER_BY",
+          "column": "salary",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «зарплата» по убыванию.",
+        "label": "entailment",
+        "confidence": 0.9980779886245728,
+        "probabilities": {
+          "entailment": 0.9980779886245728,
+          "neutral": 0.001729666953906417,
+          "contradiction": 0.0001924414245877415
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LIMIT",
+          "value": 6
+        },
+        "hypothesis": "Количество результатов ограничено 6.",
+        "label": "neutral",
+        "confidence": 0.9984115362167358,
+        "probabilities": {
+          "entailment": 0.00018342977273277938,
+          "neutral": 0.9984115362167358,
+          "contradiction": 0.001405046903528273
+        }
+      },
+      {
+        "fact": {
+          "id": "F6",
+          "type": "OFFSET",
+          "value": 4
+        },
+        "hypothesis": "Первые 4 строк результата пропускаются.",
+        "label": "neutral",
+        "confidence": 0.8873844146728516,
+        "probabilities": {
+          "entailment": 0.000366127205779776,
+          "neutral": 0.8873844146728516,
+          "contradiction": 0.11224944144487381
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 705.706
+  },
+  {
+    "id": "LIVE23",
+    "focus": "OFFSET",
+    "sql": "SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 6 OFFSET 4",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:31.255379+00:00",
+    "text": "Выбираются имена и зарплаты сотрудников, отсортированные по убыванию зарплаты, с шестого по десятый записей.",
+    "generation_call_ms": 1274.266,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 6,
+      "entailment": 4,
+      "neutral": 0,
+      "contradiction": 2,
+      "coverage": 0.6666666666666666,
+      "contradiction_rate": 0.3333333333333333,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "name"
+        },
+        "hypothesis": "Выбираются имена.",
+        "label": "entailment",
+        "confidence": 0.9988874793052673,
+        "probabilities": {
+          "entailment": 0.9988874793052673,
+          "neutral": 0.0008799573988653719,
+          "contradiction": 0.00023258871806319803
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SELECT",
+          "column": "salary"
+        },
+        "hypothesis": "Выбираются зарплаты.",
+        "label": "entailment",
+        "confidence": 0.9985350370407104,
+        "probabilities": {
+          "entailment": 0.9985350370407104,
+          "neutral": 0.001015927060507238,
+          "contradiction": 0.0004490329301916063
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "SOURCE",
+          "table": "employees"
+        },
+        "hypothesis": "Запрос выбирает данные о сотрудниках.",
+        "label": "entailment",
+        "confidence": 0.9990173578262329,
+        "probabilities": {
+          "entailment": 0.9990173578262329,
+          "neutral": 0.0008272951235994697,
+          "contradiction": 0.00015524888294748962
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "ORDER_BY",
+          "column": "salary",
+          "direction": "DESC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «зарплата» по убыванию.",
+        "label": "entailment",
+        "confidence": 0.998672604560852,
+        "probabilities": {
+          "entailment": 0.998672604560852,
+          "neutral": 0.0011217101709917188,
+          "contradiction": 0.00020575456437654793
+        }
+      },
+      {
+        "fact": {
+          "id": "F5",
+          "type": "LIMIT",
+          "value": 6
+        },
+        "hypothesis": "Количество результатов ограничено 6.",
+        "label": "contradiction",
+        "confidence": 0.9225035309791565,
+        "probabilities": {
+          "entailment": 0.06638208031654358,
+          "neutral": 0.01111441757529974,
+          "contradiction": 0.9225035309791565
+        }
+      },
+      {
+        "fact": {
+          "id": "F6",
+          "type": "OFFSET",
+          "value": 4
+        },
+        "hypothesis": "Первые 4 строк результата пропускаются.",
+        "label": "contradiction",
+        "confidence": 0.9963434338569641,
+        "probabilities": {
+          "entailment": 0.0027807787992060184,
+          "neutral": 0.0008758072508499026,
+          "contradiction": 0.9963434338569641
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 795.235
+  },
+  {
+    "id": "LIVE24",
+    "focus": "OFFSET",
+    "sql": "SELECT city FROM clients ORDER BY city ASC OFFSET 9",
+    "method": "rule_based",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:33.349359+00:00",
+    "text": "Выбрать city из таблицы clients, упорядочено по city по возрастанию.",
+    "generation_call_ms": 268.402,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 1,
+      "contradiction": 0,
+      "coverage": 0.75,
+      "contradiction_rate": 0.0,
+      "unknown_rate": 0.25
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.991912841796875,
+        "probabilities": {
+          "entailment": 0.991912841796875,
+          "neutral": 0.0028116151224821806,
+          "contradiction": 0.005275535397231579
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.998643696308136,
+        "probabilities": {
+          "entailment": 0.998643696308136,
+          "neutral": 0.0011795592727139592,
+          "contradiction": 0.00017673590627964586
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "ORDER_BY",
+          "column": "city",
+          "direction": "ASC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «город» по возрастанию.",
+        "label": "entailment",
+        "confidence": 0.9979724287986755,
+        "probabilities": {
+          "entailment": 0.9979724287986755,
+          "neutral": 0.0017536955419927835,
+          "contradiction": 0.0002739091287367046
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "OFFSET",
+          "value": 9
+        },
+        "hypothesis": "Первые 9 строк результата пропускаются.",
+        "label": "neutral",
+        "confidence": 0.99134761095047,
+        "probabilities": {
+          "entailment": 0.00019874513964168727,
+          "neutral": 0.99134761095047,
+          "contradiction": 0.008453590795397758
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 541.013
+  },
+  {
+    "id": "LIVE24",
+    "focus": "OFFSET",
+    "sql": "SELECT city FROM clients ORDER BY city ASC OFFSET 9",
+    "method": "llm",
+    "language": "ru",
+    "started_at": "2026-11-29T22:20:34.185359+00:00",
+    "text": "Выбираются города клиентов, отсортированные по алфавиту.",
+    "generation_call_ms": 870.798,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "metrics": {
+      "total_facts": 4,
+      "entailment": 3,
+      "neutral": 0,
+      "contradiction": 1,
+      "coverage": 0.75,
+      "contradiction_rate": 0.25,
+      "unknown_rate": 0.0
+    },
+    "facts": [
+      {
+        "fact": {
+          "id": "F1",
+          "type": "SELECT",
+          "column": "city"
+        },
+        "hypothesis": "Выбирается столбец «город».",
+        "label": "entailment",
+        "confidence": 0.9950941801071167,
+        "probabilities": {
+          "entailment": 0.9950941801071167,
+          "neutral": 0.0026765090879052877,
+          "contradiction": 0.0022292749490588903
+        }
+      },
+      {
+        "fact": {
+          "id": "F2",
+          "type": "SOURCE",
+          "table": "clients"
+        },
+        "hypothesis": "Запрос выбирает данные о клиентах.",
+        "label": "entailment",
+        "confidence": 0.998076319694519,
+        "probabilities": {
+          "entailment": 0.998076319694519,
+          "neutral": 0.0015534809790551662,
+          "contradiction": 0.00037013815017417073
+        }
+      },
+      {
+        "fact": {
+          "id": "F3",
+          "type": "ORDER_BY",
+          "column": "city",
+          "direction": "ASC"
+        },
+        "hypothesis": "Результаты сортируются по столбцу «город» по возрастанию.",
+        "label": "entailment",
+        "confidence": 0.9617103338241577,
+        "probabilities": {
+          "entailment": 0.9617103338241577,
+          "neutral": 0.00777035066857934,
+          "contradiction": 0.03051925264298916
+        }
+      },
+      {
+        "fact": {
+          "id": "F4",
+          "type": "OFFSET",
+          "value": 9
+        },
+        "hypothesis": "Первые 9 строк результата пропускаются.",
+        "label": "contradiction",
+        "confidence": 0.8884910345077515,
+        "probabilities": {
+          "entailment": 0.000373135699192062,
+          "neutral": 0.1111358106136322,
+          "contradiction": 0.8884910345077515
+        }
+      }
+    ],
+    "status": "ok",
+    "evaluation_ms": 493.372
+  }
+]
